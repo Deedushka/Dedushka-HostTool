@@ -1,0 +1,514 @@
+scripted_gui = {
+	ht_opener = {
+		context_type = player_context
+		parent_window_token = top_bar
+		window_name = ht_opener
+
+		# You can use flag here (Especially for MP games)
+		visible = {
+			ROOT = {
+				is_ai = no
+			}
+		}
+
+		properties = {
+			ht_open_btn = {
+				frame = temp
+			}
+		}
+
+		triggers = {
+			ht_open_btn_click_enabled = {
+				if = {
+					limit = {
+						has_country_flag = ht_open
+					}
+					set_temp_variable = { temp = 2 }
+				}
+				else = {
+					set_temp_variable = { temp = 1 }
+				}
+			}
+		}
+
+		effects = {
+			ht_open_btn_click = { 
+				if = {
+					limit = {
+						has_country_flag = ht_open
+					}
+					clr_country_flag = ht_open
+					set_variable = { global.ht_select_target_var = 0 }
+					set_variable = { global.ht_select_receiver_var = 0 }
+				}
+				else = {
+					set_country_flag = ht_open
+					set_variable = { global.ht_multiplier = 1 }
+				}
+			}
+		}
+	}
+
+	ht_main = {
+		context_type = player_context
+		window_name = ht_main
+
+		visible = {
+			has_country_flag = ht_open
+		}
+
+		triggers = {
+			ht_select_swap_btn_click_enabled = { NOT = { check_variable = { global.ht_select_receiver_var = 0 } } NOT = { check_variable = { global.ht_select_target_var = 0 } } }
+			ht_list_sizes_x5_click_enabled = { set_temp_variable = { ht_MULTIPLIER_temp = 5 } HT_MULTIPLIER_TRIGGER = yes }
+			ht_list_sizes_x10_click_enabled = { set_temp_variable = { ht_MULTIPLIER_temp = 10 } HT_MULTIPLIER_TRIGGER = yes }
+			ht_list_sizes_x25_click_enabled = { set_temp_variable = { ht_MULTIPLIER_temp = 25 } HT_MULTIPLIER_TRIGGER = yes }
+			ht_list_sizes_x50_click_enabled = { set_temp_variable = { ht_MULTIPLIER_temp = 50 } HT_MULTIPLIER_TRIGGER = yes }
+			ht_list_sizes_x100_click_enabled = { set_temp_variable = { ht_MULTIPLIER_temp = 100 } HT_MULTIPLIER_TRIGGER = yes }
+			ht_list_sizes_x999_click_enabled = { set_temp_variable = { ht_MULTIPLIER_temp = 999 } HT_MULTIPLIER_TRIGGER = yes }
+			ht_select_1_btn_dummy_click_enabled = { always = no }
+			ht_select_2_btn_dummy_click_enabled = { always = no }
+			ht_select_current_buff_overlay_flag_dummy_click_enabled = { always = no }
+			ht_select_current_states_one_dummy_click_enabled = { always = no }
+			ht_select_current_states_controlled_dummy_click_enabled = { always = no }
+			ht_select_current_states_remove_all_dummy_click_enabled = { always = no }
+			ht_select_current_states_list_btn_dummy_click_enabled = { always = no }
+			ht_state_one_state_capital_dummy_click_enabled = { always = no }
+			ht_state_one_state_naming_dummy_click_enabled = { always = no }
+		}
+
+		effects = {
+			ht_select_swap_btn_click = { set_temp_variable = { global.buff_temp = global.ht_select_target_var } set_variable = { global.ht_select_target_var = global.ht_select_receiver_var } set_variable = { global.ht_select_receiver_var = global.buff_temp } }
+			ht_list_sizes_x5_click = { set_temp_variable = { ht_MULTIPLIER_temp = 5 } HT_MULTIPLIER_EFFECT = yes }
+			ht_list_sizes_x10_click = { set_temp_variable = { ht_MULTIPLIER_temp = 10 } HT_MULTIPLIER_EFFECT = yes }
+			ht_list_sizes_x25_click = { set_temp_variable = { ht_MULTIPLIER_temp = 25 } HT_MULTIPLIER_EFFECT = yes }
+			ht_list_sizes_x50_click = { set_temp_variable = { ht_MULTIPLIER_temp = 50 } HT_MULTIPLIER_EFFECT = yes }
+			ht_list_sizes_x100_click = { set_temp_variable = { ht_MULTIPLIER_temp = 100 } HT_MULTIPLIER_EFFECT = yes }
+			ht_list_sizes_x999_click = { set_temp_variable = { ht_MULTIPLIER_temp = 999 } HT_MULTIPLIER_EFFECT = yes }
+		}
+	}
+
+	ht_select_current = {
+		context_type = selected_state_context
+		parent_window_name = ht_main
+		window_name = ht_select_current
+
+		visible = { always = yes }
+
+
+		triggers = {
+			ht_select_current_core_shine_frame_visible = { NOT = { check_variable = { global.ht_select_current_buff = 0 } } check_variable = { global.ht_select_current_buff = THIS } }
+			ht_select_current_core_flag_click_enabled = { OR = { check_variable = { global.ht_select_current_buff = 0 } check_variable = { global.ht_select_current_buff = THIS } } }
+			# ht_select_current_buff_overlay_flag_click_enabled = { NOT = { check_variable = { global.ht_select_current_buff = 0 } } }
+			ht_select_current_buff_overlay_flag_visible = { NOT = { check_variable = { global.ht_select_current_buff = 0 } } }
+			ht_select_current_states_one_click_enabled = { HT_CHECK_STATE_ARRAY = yes }
+			ht_select_current_states_list_btn_click_enabled = { ROOT = { if = { limit = { has_country_flag = ht_state_list_open } set_temp_variable = { list_open_temp = 2 } } else = { set_temp_variable = { list_open_temp = 1 } } } }
+			ht_state_one_state_capital_click_enabled = { is_capital = no }
+		}
+		effects = {
+			ht_select_current_core_flag_click = { if = { limit = { check_variable = { global.ht_select_current_buff = 0 } } set_variable = { global.ht_select_current_buff = THIS } } else = { set_variable = { global.ht_select_current_buff = 0 } } }
+			ht_select_current_buff_overlay_flag_click = { set_variable = { global.ht_select_current_buff = 0 } }
+			ht_select_current_states_one_click = { HT_CHANGE_STATE_ARRAY = yes }
+			ht_select_current_states_controlled_click = { CONTROLLER = { for_each_loop = { array = controlled_states if = { limit = { NOT = { is_in_array = { global.ht_marked_states = v } } } add_to_array = { global.ht_marked_states = v } } } } }
+			ht_select_current_states_remove_all_click = { clear_array = global.ht_marked_states }
+			ht_select_current_states_list_btn_click = { ROOT = { if = { limit = { has_country_flag = ht_state_list_open } clr_country_flag = ht_state_list_open } else = { set_country_flag = ht_state_list_open } } }
+			ht_state_one_state_capital_click = { CONTROLLER = { set_capital = { state = PREV } } }
+			ht_state_one_state_naming_btn_click = { ROOT = { if = { limit = { NOT = { has_country_flag = ht_state_one_state_naming } } set_country_flag = ht_state_one_state_naming clear_array = ROOT.ht_typed_word } else = { clr_country_flag = ht_state_one_state_naming clear_array = ROOT.ht_typed_word } } }
+		}
+		properties = {
+			ht_select_current_overlay_flag = { image = [?CONTROLLER.GetFlag] }
+			ht_select_current_core_flag = { image = [THIS.GetFlag] }
+			ht_select_current_buff_overlay_flag = { image = [HT_GET_CURRENT_BUFF_IMAGE] }
+			ht_select_current_states_one = { frame = check_state_temp }
+			ht_select_current_states_list_btn = { frame = list_open_temp }
+		}
+		dynamic_lists = {
+			ht_select_current_core_dynamic_list = {
+				array = ID.core_countries
+				entry_container = ht_select_current_core_entry_list
+				change_scope = yes
+			}
+		}
+	}
+	ht_state_list = {
+		context_type = selected_state_context
+		parent_window_name = ht_main
+		window_name = ht_state_list
+
+		visible = {
+			ROOT = {
+				has_country_flag = ht_state_list_open
+			}
+		}
+
+		effects = {
+			ht_state_list_container_remove_click = { remove_from_array = { global.ht_marked_states = THIS } }
+			ht_state_list_container_btn_click = { ROOT = { goto_state = PREV } }
+		}
+
+		dynamic_lists = {
+			ht_state_list_dynamic_list = {
+				array = global.ht_marked_states
+				entry_container = ht_state_list_container
+				change_scope = yes
+			}
+		}
+	}
+	
+	ht_interact_with = {
+		context_type = player_context
+		parent_window_name = ht_main
+		window_name = ht_interact_with
+
+		visible = { always = yes }
+
+		triggers = {
+			# State
+			ht_select_interact_transfer_click_enabled = { HT_CHECK_STATE_TARGET = yes } 
+			ht_select_interact_claim_click_enabled = { HT_CHECK_STATE_TARGET = yes }
+			ht_select_interact_claim_del_click_enabled = { HT_CHECK_STATE_TARGET = yes }
+			ht_select_interact_core_click_enabled = { HT_CHECK_STATE_TARGET = yes }
+			ht_select_interact_core_del_click_enabled = { HT_CHECK_STATE_TARGET = yes }
+			ht_select_interact_compliance_click_enabled = { HT_CHECK_STATE = yes }
+			ht_select_interact_compliance_del_click_enabled = { HT_CHECK_STATE = yes }
+			ht_select_interact_resistance_click_enabled = { HT_CHECK_STATE = yes }
+			ht_select_interact_resistance_del_click_enabled = { HT_CHECK_STATE = yes }
+			ht_select_interact_resistance_add_click_enabled = { HT_CHECK_STATE = yes }
+			ht_select_interact_demilitarize_click_enabled = { HT_CHECK_STATE = yes }
+			ht_select_interact_demilitarize_del_click_enabled = { HT_CHECK_STATE = yes }
+			ht_state_interact_manpower_click_enabled = { HT_CHECK_STATE = yes }
+			ht_state_interact_manpower_del_click_enabled = { HT_CHECK_STATE = yes }
+
+			# Resources
+			ht_state_interact_oil_click_enabled = { HT_CHECK_STATE = yes }
+			ht_state_interact_oil_del_click_enabled = { HT_CHECK_STATE = yes }
+			ht_state_interact_aluminium_click_enabled = { HT_CHECK_STATE = yes }
+			ht_state_interact_aluminium_del_click_enabled = { HT_CHECK_STATE = yes }
+			ht_state_interact_rubber_click_enabled = { HT_CHECK_STATE = yes }
+			ht_state_interact_rubber_del_click_enabled = { HT_CHECK_STATE = yes }
+			ht_state_interact_tungsten_click_enabled = { HT_CHECK_STATE = yes }
+			ht_state_interact_tungsten_del_click_enabled = { HT_CHECK_STATE = yes }
+			ht_state_interact_steel_click_enabled = { HT_CHECK_STATE = yes }
+			ht_state_interact_steel_del_click_enabled = { HT_CHECK_STATE = yes }
+			ht_state_interact_chromium_click_enabled = { HT_CHECK_STATE = yes }
+			ht_state_interact_chromium_del_click_enabled = { HT_CHECK_STATE = yes }
+			ht_state_interact_coal_click_enabled = { HT_CHECK_STATE = yes }
+			ht_state_interact_coal_del_click_enabled = { HT_CHECK_STATE = yes }
+
+			ht_state_build_slots_click_enabled = { HT_CHECK_STATE = yes }
+			ht_state_build_slots_del_click_enabled = { HT_CHECK_STATE = yes }
+
+			ht_select_state_category_btn_click_enabled = { set_temp_variable = { ht_tab_temp = 1 } HT_TOGGLE_EXTRA_WINDOW_CHECK = yes set_temp_variable = { category_frame = ht_frame_res } }
+			ht_state_build_btn_click_enabled = { set_temp_variable = { ht_tab_temp = 2 } HT_TOGGLE_EXTRA_WINDOW_CHECK = yes set_temp_variable = { build_frame = ht_frame_res } }
+			ht_resource_rights_btn_click_enabled = { set_temp_variable = { ht_tab_temp = 3 } HT_TOGGLE_EXTRA_WINDOW_CHECK = yes set_temp_variable = { resource_frame = ht_frame_res } }
+		}
+
+		effects = {
+			# State
+			ht_select_interact_transfer_click = { for_each_loop = { array = global.ht_marked_states var:global.ht_select_target_var = { transfer_state = v } } }
+			ht_select_interact_claim_click = { for_each_loop = { array = global.ht_marked_states var:global.ht_select_target_var = { add_state_claim = v } } }
+			ht_select_interact_claim_del_click = { for_each_loop = { array = global.ht_marked_states var:global.ht_select_target_var = { remove_state_claim = v } } }
+			ht_select_interact_core_click = { for_each_loop = { array = global.ht_marked_states var:global.ht_select_target_var = { add_state_core = v } } }
+			ht_select_interact_core_del_click = { for_each_loop = { array = global.ht_marked_states var:global.ht_select_target_var = { remove_state_core = v } } }
+			ht_select_interact_compliance_click = { for_each_scope_loop = { array = global.ht_marked_states add_compliance = global.ht_multiplier } }
+			ht_select_interact_compliance_del_click = { set_temp_variable = { ht_neg = global.ht_multiplier } multiply_temp_variable = { ht_neg = -1 } for_each_scope_loop = { array = global.ht_marked_states add_compliance =  ht_neg } }
+			ht_select_interact_resistance_click = { for_each_scope_loop = { array = global.ht_marked_states add_resistance = global.ht_multiplier } }
+			ht_select_interact_resistance_add_click = { for_each_scope_loop = { array = global.ht_marked_states if = { limit = { has_resistance = yes } cancel_resistance = yes } else = { start_resistance = yes } } }
+			ht_select_interact_resistance_del_click = { set_temp_variable = { ht_neg = global.ht_multiplier } multiply_temp_variable = { ht_neg = -1 } for_each_scope_loop = { array = global.ht_marked_states add_resistance =  ht_neg } }
+			ht_select_interact_demilitarize_click = { for_each_scope_loop = { array = global.ht_marked_states set_demilitarized_zone = yes } }
+			ht_select_interact_demilitarize_del_click = { for_each_scope_loop = { array = global.ht_marked_states set_demilitarized_zone = no } }
+			ht_state_interact_manpower_click = { set_temp_variable = { ht_1k = global.ht_multiplier } multiply_temp_variable = { ht_1k = 1000 } for_each_scope_loop = { array = global.ht_marked_states add_manpower = ht_1k } }
+			ht_state_interact_manpower_del_click = { set_temp_variable = { ht_1k_neg = global.ht_multiplier } multiply_temp_variable = { ht_1k_neg = -1000 } for_each_scope_loop = { array = global.ht_marked_states add_manpower = ht_1k_neg } }
+			
+			# Resources
+			ht_state_interact_oil_click = { for_each_scope_loop = { array = global.ht_marked_states add_resource = { type = oil amount = global.ht_multiplier } } }
+			ht_state_interact_oil_del_click = { set_temp_variable = { ht_res_temp = 1 } HT_CHANGE_STATE_REMOVE_RESOURCES = yes }
+			ht_state_interact_aluminium_click = { for_each_scope_loop = { array = global.ht_marked_states add_resource = { type = aluminium amount = global.ht_multiplier } } }
+			ht_state_interact_aluminium_del_click = { set_temp_variable = { ht_res_temp = 2 } HT_CHANGE_STATE_REMOVE_RESOURCES = yes }
+			ht_state_interact_rubber_click = { for_each_scope_loop = { array = global.ht_marked_states add_resource = { type = rubber amount = global.ht_multiplier } } }
+			ht_state_interact_rubber_del_click = { set_temp_variable = { ht_res_temp = 3 } HT_CHANGE_STATE_REMOVE_RESOURCES = yes }
+			ht_state_interact_tungsten_click = { for_each_scope_loop = { array = global.ht_marked_states add_resource = { type = tungsten amount = global.ht_multiplier } } }
+			ht_state_interact_tungsten_del_click = { set_temp_variable = { ht_res_temp = 4 } HT_CHANGE_STATE_REMOVE_RESOURCES = yes }
+			ht_state_interact_steel_click = { for_each_scope_loop = { array = global.ht_marked_states add_resource = { type = steel amount = global.ht_multiplier } } }
+			ht_state_interact_steel_del_click = { set_temp_variable = { ht_res_temp = 5 } HT_CHANGE_STATE_REMOVE_RESOURCES = yes }
+			ht_state_interact_chromium_click = { for_each_scope_loop = { array = global.ht_marked_states add_resource = { type = chromium amount = global.ht_multiplier } } }
+			ht_state_interact_chromium_del_click = { set_temp_variable = { ht_res_temp = 6 } HT_CHANGE_STATE_REMOVE_RESOURCES = yes }
+			ht_state_interact_coal_click = { for_each_scope_loop = { array = global.ht_marked_states add_resource = { type = coal amount = global.ht_multiplier } } }
+			ht_state_interact_coal_del_click = { set_temp_variable = { ht_res_temp = 7 } HT_CHANGE_STATE_REMOVE_RESOURCES = yes }
+
+			ht_state_build_slots_click = { for_each_scope_loop = { array = global.ht_marked_states add_extra_state_shared_building_slots = global.ht_multiplier } }
+			ht_state_build_slots_del_click = { set_temp_variable = { ht_neg = global.ht_multiplier } multiply_temp_variable = { ht_neg = -1 } for_each_scope_loop = { array = global.ht_marked_states add_extra_state_shared_building_slots = ht_neg } }
+
+			ht_select_state_category_btn_click = { set_temp_variable = { ht_extra_temp = 1 } HT_TOGGLE_EXTRA_WINDOW = yes }
+			ht_state_build_btn_click = { set_temp_variable = { ht_extra_temp = 2 } HT_TOGGLE_EXTRA_WINDOW = yes }
+			ht_resource_rights_btn_click = { set_temp_variable = { ht_extra_temp = 3 } HT_TOGGLE_EXTRA_WINDOW = yes }
+		}
+
+		properties = {
+			ht_select_state_category_btn = { frame = category_frame }
+			ht_state_build_btn = { frame = build_frame }
+			ht_resource_rights_btn = { frame = resource_frame }
+		}
+	}
+
+	ht_select_1 = {
+		context_type = selected_state_context
+		parent_window_name = ht_main
+		window_name = ht_select_1
+
+		visible = { always = yes }
+
+		triggers = {
+			ht_select_1_off_btn_visible = { check_variable = { global.ht_select_target_var = 0 } }
+			ht_select_1_on_btn_visible = { NOT = { check_variable = { global.ht_select_target_var = 0 } } }
+			ht_select_1_off_btn_click_enabled = { OR = { NOT = { check_variable = { global.ht_select_receiver_var = CONTROLLER } } NOT = { check_variable = { global.ht_select_current_buff = 0 } } } OR = { NOT = { check_variable = { global.ht_select_current_buff = global.ht_select_receiver_var } } check_variable = { global.ht_select_current_buff = 0 } } }
+		}
+
+		effects = {
+			ht_select_1_off_btn_click = { if = { limit = { check_variable = { global.ht_select_current_buff = 0 } } set_variable = { global.ht_select_target_var = CONTROLLER } } else = { set_variable = { global.ht_select_target_var = global.ht_select_current_buff } } }
+			ht_select_1_on_btn_click = { set_variable = { global.ht_select_target_var = 0 } }
+		}
+	}
+
+	ht_select_2 = {
+		context_type = selected_state_context
+		parent_window_name = ht_main
+		window_name = ht_select_2
+
+		visible = { always = yes }
+
+		triggers = {
+			ht_select_2_off_btn_visible = { check_variable = { global.ht_select_receiver_var = 0 } }
+			ht_select_2_on_btn_visible = { NOT = { check_variable = { global.ht_select_receiver_var = 0 } } }
+			ht_select_2_off_btn_click_enabled = { OR = { NOT = { check_variable = { global.ht_select_target_var = CONTROLLER } } NOT = { check_variable = { global.ht_select_current_buff = 0 } } } OR = { NOT = { check_variable = { global.ht_select_current_buff = global.ht_select_target_var } } check_variable = { global.ht_select_current_buff = 0 } } }
+		}
+
+		effects = {
+			ht_select_2_off_btn_click = { if = { limit = { check_variable = { global.ht_select_current_buff = 0 } } set_variable = { global.ht_select_receiver_var = CONTROLLER } } else = { set_variable = { global.ht_select_receiver_var = global.ht_select_current_buff } } }
+			ht_select_2_on_btn_click = { set_variable = { global.ht_select_receiver_var = 0 } }
+		}
+	}
+
+	ht_state_category_extra = { 
+		context_type = selected_state_context
+		parent_window_name = ht_main
+		window_name = ht_state_category_extra
+
+		visible = { ROOT = { check_variable = { ht_extra_window_var = 1 } } }
+
+		triggers = {
+			ht_category_wasteland_btn_click_enabled = { HT_CHECK_STATE = yes if = { limit = { has_state_category = wasteland } set_temp_variable = { wasteland_frame = 1 } } else = { set_temp_variable = { wasteland_frame = 2 } } }
+			ht_category_enclave_btn_click_enabled = { HT_CHECK_STATE = yes if = { limit = { has_state_category = enclave } set_temp_variable = { enclave_frame = 1 } } else = { set_temp_variable = { enclave_frame = 2 } } }
+			ht_category_tiny_island_btn_click_enabled = { HT_CHECK_STATE = yes if = { limit = { has_state_category = tiny_island } set_temp_variable = { tiny_island_frame = 1 } } else = { set_temp_variable = { tiny_island_frame = 2 } } }
+			ht_category_pastoral_btn_click_enabled = { HT_CHECK_STATE = yes if = { limit = { has_state_category = pastoral } set_temp_variable = { pastoral_frame = 1 } } else = { set_temp_variable = { pastoral_frame = 2 } } }
+			ht_category_small_island_btn_click_enabled = { HT_CHECK_STATE = yes if = { limit = { has_state_category = small_island } set_temp_variable = { small_island_frame = 1 } } else = { set_temp_variable = { small_island_frame = 2 } } }
+			ht_category_large_island_btn_click_enabled = { HT_CHECK_STATE = yes if = { limit = { has_state_category = large_island } set_temp_variable = { large_island_frame = 1 } } else = { set_temp_variable = { large_island_frame = 2 } } }
+			ht_category_rural_btn_click_enabled = { HT_CHECK_STATE = yes if = { limit = { has_state_category = rural } set_temp_variable = { rural_frame = 1 } } else = { set_temp_variable = { rural_frame = 2 } } }
+			ht_category_developed_rural_btn_click_enabled = { HT_CHECK_STATE = yes if = { limit = { has_state_category = town } set_temp_variable = { town_frame = 1 } } else = { set_temp_variable = { town_frame = 2 } } }
+			ht_category_sparse_urban_btn_click_enabled = { HT_CHECK_STATE = yes if = { limit = { has_state_category = large_town } set_temp_variable = { large_town_frame = 1 } } else = { set_temp_variable = { large_town_frame = 2 } } }
+			ht_category_urban_btn_click_enabled = { HT_CHECK_STATE = yes if = { limit = { has_state_category = city } set_temp_variable = { city_frame = 1 } } else = { set_temp_variable = { city_frame = 2 } } }
+			ht_category_dense_urban_btn_click_enabled = { HT_CHECK_STATE = yes if = { limit = { has_state_category = large_city } set_temp_variable = { large_city_frame = 1 } } else = { set_temp_variable = { large_city_frame = 2 } } }
+			ht_category_metropolis_btn_click_enabled = { HT_CHECK_STATE = yes if = { limit = { has_state_category = metropolis } set_temp_variable = { metropolis_frame = 1 } } else = { set_temp_variable = { metropolis_frame = 2 } } }
+			ht_category_megalopolis_btn_click_enabled = { HT_CHECK_STATE = yes if = { limit = { has_state_category = megalopolis } set_temp_variable = { megalopolis_frame = 1 } } else = { set_temp_variable = { megalopolis_frame = 2 } } }
+		}
+
+		effects = {
+			ht_category_wasteland_btn_click = { for_each_scope_loop = { array = global.ht_marked_states set_state_category = wasteland } }
+			ht_category_enclave_btn_click = { for_each_scope_loop = { array = global.ht_marked_states set_state_category = enclave } }
+			ht_category_tiny_island_btn_click = { for_each_scope_loop = { array = global.ht_marked_states set_state_category = tiny_island } }
+			ht_category_pastoral_btn_click = { for_each_scope_loop = { array = global.ht_marked_states set_state_category = pastoral } }
+			ht_category_small_island_btn_click = { for_each_scope_loop = { array = global.ht_marked_states set_state_category = small_island } }
+			ht_category_large_island_btn_click = { for_each_scope_loop = { array = global.ht_marked_states set_state_category = large_island } }
+			ht_category_rural_btn_click = { for_each_scope_loop = { array = global.ht_marked_states set_state_category = rural } }
+			ht_category_developed_rural_btn_click = { for_each_scope_loop = { array = global.ht_marked_states set_state_category = town } }
+			ht_category_sparse_urban_btn_click = { for_each_scope_loop = { array = global.ht_marked_states set_state_category = large_town } }
+			ht_category_urban_btn_click = { for_each_scope_loop = { array = global.ht_marked_states set_state_category = city } }
+			ht_category_dense_urban_btn_click = { for_each_scope_loop = { array = global.ht_marked_states set_state_category = large_city } }
+			ht_category_metropolis_btn_click = { for_each_scope_loop = { array = global.ht_marked_states set_state_category = metropolis } }
+			ht_category_megalopolis_btn_click = { for_each_scope_loop = { array = global.ht_marked_states set_state_category = megalopolis } }
+		}
+
+		properties = {
+			ht_category_wasteland_btn = { frame = wasteland_frame }
+			ht_category_enclave_btn = { frame = enclave_frame }
+			ht_category_tiny_island_btn = { frame = tiny_island_frame }
+			ht_category_pastoral_btn = { frame = pastoral_frame }
+			ht_category_small_island_btn = { frame = small_island_frame }
+			ht_category_large_island_btn = { frame = large_island_frame }
+			ht_category_rural_btn = { frame = rural_frame }
+			ht_category_developed_rural_btn = { frame = town_frame }
+			ht_category_sparse_urban_btn = { frame = large_town_frame }
+			ht_category_urban_btn = { frame = city_frame }
+			ht_category_dense_urban_btn = { frame = large_city_frame }
+			ht_category_metropolis_btn = { frame = metropolis_frame }
+			ht_category_megalopolis_btn = { frame = megalopolis_frame }
+		}
+	}
+
+	ht_build_extra = { 
+		context_type = selected_state_context
+		parent_window_name = ht_main
+		window_name = ht_build_extra
+
+		visible = { ROOT = { check_variable = { ht_extra_window_var = 2 } } }
+
+		triggers = {
+			ht_build_state_btn_click_enabled = { HT_CHECK_STATE = yes }
+			ht_build_state_btn_del_click_enabled = { HT_CHECK_STATE = yes }
+			ht_build_state_btn_del_visible = { HT_DONT_WORKING_BUILDING_DEL = yes }
+		}
+
+		effects = {
+			ht_build_state_btn_click = { HT_BUILD_IN_STATE = yes }
+			ht_build_state_btn_del_click = { HT_REMOVE_IN_STATE = yes }
+		}
+
+		properties = {
+			ht_build_state_btn = { frame = v }
+		}
+
+		dynamic_lists = {
+			ht_build_state_list = {
+				array = global.ht_build_state
+				entry_container = ht_build_state_list_container
+				change_scope = no
+			}
+		}
+	}
+
+	ht_resource_rights_extra = {
+		context_type = selected_state_context
+		parent_window_name = ht_main
+		window_name = ht_resource_rights_extra
+
+		visible = { ROOT = { check_variable = { ht_extra_window_var = 3 } } }
+
+		triggers = {
+			ht_resource_rights_flag_btn_click_enabled = { HT_CHECK_RESOURCE_FLAG = yes }
+			ht_resource_rights_flag_btn_visible = { HT_CHECK_RESOURCE_FLAG = yes }
+			ht_resource_rights_flag_frame_visible = { HT_CHECK_RESOURCE_FLAG = yes }
+			ht_resource_rights_btn_click_enabled = { HT_CHECK_STATE_TARGET = yes }
+			ht_resource_rights_extra_add_btn_click_enabled = { HT_CHECK_STATE_TARGET = yes }
+			ht_resource_rights_extra_del_btn_click_enabled = { HT_CHECK_STATE_TARGET = yes }
+		}
+
+		effects = {
+			ht_resource_rights_flag_btn_click = { HT_REMOVE_RR = yes }
+			ht_resource_rights_btn_click = { HT_GIVE_RR = yes }
+			ht_resource_rights_extra_add_btn_click = { HT_GIVE_RR = yes }
+			ht_resource_rights_extra_del_btn_click = { HT_REMOVE_RR = yes }
+		}
+
+		properties = {
+			ht_resource_rights_btn = { frame = v }
+			ht_resource_rights_flag_btn = { image = [HT_CHECK_CURRENT_RIGHTS] }
+		}
+
+		dynamic_lists = {
+			ht_resource_rights_extra_list = {
+				array = global.ht_resources
+				entry_container = ht_resource_rights_extra_list_container
+				change_scope = no
+			}
+		}
+	}
+
+	ht_state_one_state_naming = {
+		context_type = selected_state_context
+		parent_window_name = ht_main
+		window_name = ht_state_one_state_naming
+
+		visible = { ROOT = { has_country_flag = ht_state_one_state_naming } }
+
+		triggers = { 
+			htk_Q_click_enabled = { check_variable = { ROOT.ht_typed_word^num < 20 } }
+			htk_W_click_enabled = { check_variable = { ROOT.ht_typed_word^num < 20 } }
+			htk_E_click_enabled = { check_variable = { ROOT.ht_typed_word^num < 20 } }
+			htk_R_click_enabled = { check_variable = { ROOT.ht_typed_word^num < 20 } }
+			htk_T_click_enabled = { check_variable = { ROOT.ht_typed_word^num < 20 } }
+			htk_Y_click_enabled = { check_variable = { ROOT.ht_typed_word^num < 20 } }
+			htk_U_click_enabled = { check_variable = { ROOT.ht_typed_word^num < 20 } }
+			htk_I_click_enabled = { check_variable = { ROOT.ht_typed_word^num < 20 } }
+			htk_O_click_enabled = { check_variable = { ROOT.ht_typed_word^num < 20 } }
+			htk_P_click_enabled = { check_variable = { ROOT.ht_typed_word^num < 20 } }
+			htk_A_click_enabled = { check_variable = { ROOT.ht_typed_word^num < 20 } }
+			htk_S_click_enabled = { check_variable = { ROOT.ht_typed_word^num < 20 } }
+			htk_D_click_enabled = { check_variable = { ROOT.ht_typed_word^num < 20 } }
+			htk_F_click_enabled = { check_variable = { ROOT.ht_typed_word^num < 20 } }
+			htk_G_click_enabled = { check_variable = { ROOT.ht_typed_word^num < 20 } }
+			htk_H_click_enabled = { check_variable = { ROOT.ht_typed_word^num < 20 } }
+			htk_J_click_enabled = { check_variable = { ROOT.ht_typed_word^num < 20 } }
+			htk_K_click_enabled = { check_variable = { ROOT.ht_typed_word^num < 20 } }
+			htk_L_click_enabled = { check_variable = { ROOT.ht_typed_word^num < 20 } }
+			htk_Z_click_enabled = { check_variable = { ROOT.ht_typed_word^num < 20 } }
+			htk_X_click_enabled = { check_variable = { ROOT.ht_typed_word^num < 20 } }
+			htk_C_click_enabled = { check_variable = { ROOT.ht_typed_word^num < 20 } }
+			htk_V_click_enabled = { check_variable = { ROOT.ht_typed_word^num < 20 } }
+			htk_B_click_enabled = { check_variable = { ROOT.ht_typed_word^num < 20 } }
+			htk_N_click_enabled = { check_variable = { ROOT.ht_typed_word^num < 20 } }
+			htk_M_click_enabled = { check_variable = { ROOT.ht_typed_word^num < 20 } }
+			htk_SPACE_click_enabled = { check_variable = { ROOT.ht_typed_word^num < 20 } }
+		}
+
+		effects = {
+			# ASCII
+			htk_Q_click = { add_to_array = { ROOT.ht_typed_word = 97 } }
+			htk_Shift_Q_click = { add_to_array = { ROOT.ht_typed_word = 65 } }
+			htk_W_click = { add_to_array = { ROOT.ht_typed_word = 98 } }
+			htk_Shift_W_click = { add_to_array = { ROOT.ht_typed_word = 66 } }
+			htk_E_click = { add_to_array = { ROOT.ht_typed_word = 99 } }
+			htk_Shift_E_click = { add_to_array = { ROOT.ht_typed_word = 67 } }
+			htk_R_click = { add_to_array = { ROOT.ht_typed_word = 100 } }
+			htk_Shift_R_click = { add_to_array = { ROOT.ht_typed_word = 68 } }
+			htk_T_click = { add_to_array = { ROOT.ht_typed_word = 101 } }
+			htk_Shift_T_click = { add_to_array = { ROOT.ht_typed_word = 69 } }
+			htk_Y_click = { add_to_array = { ROOT.ht_typed_word = 102 } }
+			htk_Shift_Y_click = { add_to_array = { ROOT.ht_typed_word = 70 } }
+			htk_U_click = { add_to_array = { ROOT.ht_typed_word = 103 } }
+			htk_Shift_U_click = { add_to_array = { ROOT.ht_typed_word = 71 } }
+			htk_I_click = { add_to_array = { ROOT.ht_typed_word = 104 } }
+			htk_Shift_I_click = { add_to_array = { ROOT.ht_typed_word = 72 } }
+			htk_O_click = { add_to_array = { ROOT.ht_typed_word = 105 } }
+			htk_Shift_O_click = { add_to_array = { ROOT.ht_typed_word = 73 } }
+			htk_P_click = { add_to_array = { ROOT.ht_typed_word = 106 } }
+			htk_Shift_P_click = { add_to_array = { ROOT.ht_typed_word = 74 } }
+			htk_A_click = { add_to_array = { ROOT.ht_typed_word = 107 } }
+			htk_Shift_A_click = { add_to_array = { ROOT.ht_typed_word = 75 } }
+			htk_S_click = { add_to_array = { ROOT.ht_typed_word = 108 } }
+			htk_Shift_S_click = { add_to_array = { ROOT.ht_typed_word = 76 } }
+			htk_D_click = { add_to_array = { ROOT.ht_typed_word = 109 } }
+			htk_Shift_D_click = { add_to_array = { ROOT.ht_typed_word = 77 } }
+			htk_F_click = { add_to_array = { ROOT.ht_typed_word = 110 } }
+			htk_Shift_F_click = { add_to_array = { ROOT.ht_typed_word = 78 } }
+			htk_G_click = { add_to_array = { ROOT.ht_typed_word = 111 } }
+			htk_Shift_G_click = { add_to_array = { ROOT.ht_typed_word = 79 } }
+			htk_H_click = { add_to_array = { ROOT.ht_typed_word = 112 } }
+			htk_Shift_H_click = { add_to_array = { ROOT.ht_typed_word = 80 } }
+			htk_J_click = { add_to_array = { ROOT.ht_typed_word = 113 } }
+			htk_Shift_J_click = { add_to_array = { ROOT.ht_typed_word = 81 } }
+			htk_K_click = { add_to_array = { ROOT.ht_typed_word = 114 } }
+			htk_Shift_K_click = { add_to_array = { ROOT.ht_typed_word = 82 } }
+			htk_L_click = { add_to_array = { ROOT.ht_typed_word = 115 } }
+			htk_Shift_L_click = { add_to_array = { ROOT.ht_typed_word = 83 } }
+			htk_Z_click = { add_to_array = { ROOT.ht_typed_word = 116 } }
+			htk_Shift_Z_click = { add_to_array = { ROOT.ht_typed_word = 84 } }
+			htk_X_click = { add_to_array = { ROOT.ht_typed_word = 117 } }
+			htk_Shift_X_click = { add_to_array = { ROOT.ht_typed_word = 85 } }
+			htk_C_click = { add_to_array = { ROOT.ht_typed_word = 118 } }
+			htk_Shift_C_click = { add_to_array = { ROOT.ht_typed_word = 86 } }
+			htk_V_click = { add_to_array = { ROOT.ht_typed_word = 119 } }
+			htk_Shift_V_click = { add_to_array = { ROOT.ht_typed_word = 87 } }
+			htk_B_click = { add_to_array = { ROOT.ht_typed_word = 120 } }
+			htk_Shift_B_click = { add_to_array = { ROOT.ht_typed_word = 88 } }
+			htk_N_click = { add_to_array = { ROOT.ht_typed_word = 121 } }
+			htk_Shift_N_click = { add_to_array = { ROOT.ht_typed_word = 89 } }
+			htk_M_click = { add_to_array = { ROOT.ht_typed_word = 122 } }
+			htk_Shift_M_click = { add_to_array = { ROOT.ht_typed_word = 90 } }
+			htk_SPACE_click = { add_to_array = { ROOT.ht_typed_word = 32 } }
+			htk_Shift_SPACE_click = { add_to_array = { ROOT.ht_typed_word = 32 } }
+			htk_BACKSPACE_click = { if = { limit = { check_variable = { ROOT.ht_typed_word^num > 0 } } set_temp_variable = { temp_size = ROOT.ht_typed_word^num } subtract_from_temp_variable = { temp_size = 1 } remove_from_array = { array = ROOT.ht_typed_word index = temp_size } } }
+			htk_Shift_BACKSPACE_click = { if = { limit = { check_variable = { ROOT.ht_typed_word^num > 0 } } set_temp_variable = { temp_size = ROOT.ht_typed_word^num } subtract_from_temp_variable = { temp_size = 1 } remove_from_array = { array = ROOT.ht_typed_word index = temp_size } } }
+			htk_APPLY_click = { meta_effect = { text = { set_state_name = "[NAME]" } NAME = "[GetTypedName]" } }
+			htk_RESET_click = { reset_state_name = yes }
+		}
+	}
+}

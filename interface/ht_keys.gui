@@ -1,0 +1,316 @@
+guiTypes = {
+	containerWindowType = {
+		name = ht_state_one_state_naming
+		position = { x = 500 y = 70 }
+		size = { width = 245 height = 80 }
+
+		background = {
+			name = bg
+			quadTextureSprite = GFX_tiled_window_thin_border2
+		}
+
+		instantTextBoxType = {
+			name = ht_state_one_state_naming_text
+			position = { x = 20 y = 20 }
+			font = "hoi_16mbs"
+			format = left
+			text = "[GetTypedName]"
+		}
+
+		buttonType = {
+			name = htk_Q
+			quadTextureSprite = GFX_blank
+			shortcut = "Q"
+		}
+		buttonType = {
+			name = htk_W
+			quadTextureSprite = GFX_blank
+			shortcut = "W"
+		}
+		buttonType = {
+			name = htk_E
+			quadTextureSprite = GFX_blank
+			shortcut = "E"
+		}
+		buttonType = {
+			name = htk_R
+			quadTextureSprite = GFX_blank
+			shortcut = "R"
+		}
+		buttonType = {
+			name = htk_T
+			quadTextureSprite = GFX_blank
+			shortcut = "T"
+		}
+		buttonType = {
+			name = htk_Y
+			quadTextureSprite = GFX_blank
+			shortcut = "Y"
+		}
+		buttonType = {
+			name = htk_U
+			quadTextureSprite = GFX_blank
+			shortcut = "U"
+		}
+		buttonType = {
+			name = htk_I
+			quadTextureSprite = GFX_blank
+			shortcut = "I"
+		}
+		buttonType = {
+			name = htk_O
+			quadTextureSprite = GFX_blank
+			shortcut = "O"
+		}
+		buttonType = {
+			name = htk_P
+			quadTextureSprite = GFX_blank
+			shortcut = "P"
+		}
+		buttonType = {
+			name = htk_A
+			quadTextureSprite = GFX_blank
+			shortcut = "A"
+		}
+		buttonType = {
+			name = htk_S
+			quadTextureSprite = GFX_blank
+			shortcut = "S"
+		}
+		buttonType = {
+			name = htk_D
+			quadTextureSprite = GFX_blank
+			shortcut = "D"
+		}
+		buttonType = {
+			name = htk_F
+			quadTextureSprite = GFX_blank
+			shortcut = "F"
+		}
+		buttonType = {
+			name = htk_G
+			quadTextureSprite = GFX_blank
+			shortcut = "G"
+		}
+		buttonType = {
+			name = htk_H
+			quadTextureSprite = GFX_blank
+			shortcut = "H"
+		}
+		buttonType = {
+			name = htk_J
+			quadTextureSprite = GFX_blank
+			shortcut = "J"
+		}
+		buttonType = {
+			name = htk_K
+			quadTextureSprite = GFX_blank
+			shortcut = "K"
+		}
+		buttonType = {
+			name = htk_L
+			quadTextureSprite = GFX_blank
+			shortcut = "L"
+		}
+		buttonType = {
+			name = htk_Z
+			quadTextureSprite = GFX_blank
+			shortcut = "Z"
+		}
+		buttonType = {
+			name = htk_X
+			quadTextureSprite = GFX_blank
+			shortcut = "X"
+		}
+		buttonType = {
+			name = htk_C
+			quadTextureSprite = GFX_blank
+			shortcut = "C"
+		}
+		buttonType = {
+			name = htk_V
+			quadTextureSprite = GFX_blank
+			shortcut = "V"
+		}
+		buttonType = {
+			name = htk_B
+			quadTextureSprite = GFX_blank
+			shortcut = "B"
+		}
+		buttonType = {
+			name = htk_N
+			quadTextureSprite = GFX_blank
+			shortcut = "N"
+		}
+		buttonType = {
+			name = htk_M
+			quadTextureSprite = GFX_blank
+			shortcut = "M"
+		}
+		buttonType = {
+			name = htk_Shift_Q
+			quadTextureSprite = GFX_blank
+			shortcut = "SHIFT+Q"
+		}
+		buttonType = {
+			name = htk_Shift_W
+			quadTextureSprite = GFX_blank
+			shortcut = "SHIFT+W"
+		}
+		buttonType = {
+			name = htk_Shift_E
+			quadTextureSprite = GFX_blank
+			shortcut = "SHIFT+E"
+		}
+		buttonType = {
+			name = htk_Shift_R
+			quadTextureSprite = GFX_blank
+			shortcut = "SHIFT+R"
+		}
+		buttonType = {
+			name = htk_Shift_T
+			quadTextureSprite = GFX_blank
+			shortcut = "SHIFT+T"
+		}
+		buttonType = {
+			name = htk_Shift_Y
+			quadTextureSprite = GFX_blank
+			shortcut = "SHIFT+Y"
+		}
+		buttonType = {
+			name = htk_Shift_U
+			quadTextureSprite = GFX_blank
+			shortcut = "SHIFT+U"
+		}
+		buttonType = {
+			name = htk_Shift_I
+			quadTextureSprite = GFX_blank
+			shortcut = "SHIFT+I"
+		}
+		buttonType = {
+			name = htk_Shift_O
+			quadTextureSprite = GFX_blank
+			shortcut = "SHIFT+O"
+		}
+		buttonType = {
+			name = htk_Shift_P
+			quadTextureSprite = GFX_blank
+			shortcut = "SHIFT+P"
+		}
+		buttonType = {
+			name = htk_Shift_A
+			quadTextureSprite = GFX_blank
+			shortcut = "SHIFT+A"
+		}
+		buttonType = {
+			name = htk_Shift_S
+			quadTextureSprite = GFX_blank
+			shortcut = "SHIFT+S"
+		}
+		buttonType = {
+			name = htk_Shift_D
+			quadTextureSprite = GFX_blank
+			shortcut = "SHIFT+D"
+		}
+		buttonType = {
+			name = htk_Shift_F
+			quadTextureSprite = GFX_blank
+			shortcut = "SHIFT+F"
+		}
+		buttonType = {
+			name = htk_Shift_G
+			quadTextureSprite = GFX_blank
+			shortcut = "SHIFT+G"
+		}
+		buttonType = {
+			name = htk_Shift_H
+			quadTextureSprite = GFX_blank
+			shortcut = "SHIFT+H"
+		}
+		buttonType = {
+			name = htk_Shift_J
+			quadTextureSprite = GFX_blank
+			shortcut = "SHIFT+J"
+		}
+		buttonType = {
+			name = htk_Shift_K
+			quadTextureSprite = GFX_blank
+			shortcut = "SHIFT+K"
+		}
+		buttonType = {
+			name = htk_Shift_L
+			quadTextureSprite = GFX_blank
+			shortcut = "SHIFT+L"
+		}
+		buttonType = {
+			name = htk_Shift_Z
+			quadTextureSprite = GFX_blank
+			shortcut = "SHIFT+Z"
+		}
+		buttonType = {
+			name = htk_Shift_X
+			quadTextureSprite = GFX_blank
+			shortcut = "SHIFT+X"
+		}
+		buttonType = {
+			name = htk_Shift_C
+			quadTextureSprite = GFX_blank
+			shortcut = "SHIFT+C"
+		}
+		buttonType = {
+			name = htk_Shift_V
+			quadTextureSprite = GFX_blank
+			shortcut = "SHIFT+V"
+		}
+		buttonType = {
+			name = htk_Shift_B
+			quadTextureSprite = GFX_blank
+			shortcut = "SHIFT+B"
+		}
+		buttonType = {
+			name = htk_Shift_N
+			quadTextureSprite = GFX_blank
+			shortcut = "SHIFT+N"
+		}
+		buttonType = {
+			name = htk_Shift_M
+			quadTextureSprite = GFX_blank
+			shortcut = "SHIFT+M"
+		}
+		buttonType = {
+			name = htk_SPACE
+			quadTextureSprite = GFX_blank
+			shortcut = "SPACE"
+		}
+		buttonType = {
+			name = htk_BACKSPACE
+			quadTextureSprite = GFX_blank
+			shortcut = "BACKSPACE"
+		}
+		buttonType = {
+			name = htk_Shift_SPACE
+			quadTextureSprite = GFX_blank
+			shortcut = "SHIFT+SPACE"
+		}
+		buttonType = {
+			name = htk_Shift_BACKSPACE
+			quadTextureSprite = GFX_blank
+			shortcut = "SHIFT+BACKSPACE"
+		}
+
+		buttonType = {
+			name = htk_APPLY
+			position = { x = 200 y = 40 }
+			scale = 0.8
+			quadTextureSprite = GFX_transfer_all_btn
+			pdx_tooltip = htk_APPLY_tt
+		}
+		buttonType = {
+			name = htk_RESET
+			position = { x = 200 y = 15 }
+			scale = 0.8
+			quadTextureSprite = GFX_NV_btn_reset
+			pdx_tooltip = htk_RESET_tt
+		}
+	}
+}

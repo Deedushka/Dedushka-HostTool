@@ -1,0 +1,532 @@
+HT_MULTIPLIER_EFFECT = {
+    if = {
+        limit = {
+            check_variable = { global.ht_multiplier = 1 }
+        }
+		set_variable = { global.ht_multiplier = ht_MULTIPLIER_temp }
+    }
+	else = {
+		set_variable = { global.ht_multiplier = 1 }
+	}
+}
+HT_CHANGE_STATE_ARRAY = {
+	if = {
+		limit = {
+			is_in_array = { global.ht_marked_states = THIS }
+		}
+		remove_from_array = { global.ht_marked_states = THIS }
+	}
+	else = {
+		add_to_array = { global.ht_marked_states = THIS }
+	}
+}
+# Check that the resources are not less than 0
+# 1 - oil 2 - aluminium 3 - rubber 4 - tungsten 5 - steel 6 - chromium 7 - coal
+HT_CHANGE_STATE_REMOVE_RESOURCES = {
+	for_each_scope_loop = {
+		array = global.ht_marked_states
+		if = {
+			limit = { check_variable = { ht_res_temp = 1 } }
+			set_temp_variable = { step_temp = 0 }
+			while_loop_effect = {
+				limit = { 
+					check_variable = { resource@oil > 0 }
+					check_variable = { step_temp < global.ht_multiplier }
+				}
+				add_resource = { type = oil amount = -1 }
+				add_to_temp_variable = { step_temp = 1 }
+			}
+		}
+		else_if = {
+			limit = { check_variable = { ht_res_temp = 2 } }
+			set_temp_variable = { step_temp = 0 }
+			while_loop_effect = {
+				limit = { 
+					check_variable = { resource@aluminium > 0 }
+					check_variable = { step_temp < global.ht_multiplier }
+				}
+				add_resource = { type = aluminium amount = -1 }
+				add_to_temp_variable = { step_temp = 1 }
+			}
+		}
+		else_if = {
+			limit = { check_variable = { ht_res_temp = 3 } }
+			set_temp_variable = { step_temp = 0 }
+			while_loop_effect = {
+				limit = { 
+					check_variable = { resource@rubber > 0 }
+					check_variable = { step_temp < global.ht_multiplier }
+				}
+				add_resource = { type = rubber amount = -1 }
+				add_to_temp_variable = { step_temp = 1 }
+			}
+		}
+		else_if = {
+			limit = { check_variable = { ht_res_temp = 4 } }
+			set_temp_variable = { step_temp = 0 }
+			while_loop_effect = {
+				limit = { 
+					check_variable = { resource@tungsten > 0 }
+					check_variable = { step_temp < global.ht_multiplier }
+				}
+				add_resource = { type = tungsten amount = -1 }
+				add_to_temp_variable = { step_temp = 1 }
+			}
+		}
+		else_if = {
+			limit = { check_variable = { ht_res_temp = 5 } }
+			set_temp_variable = { step_temp = 0 }
+			while_loop_effect = {
+				limit = { 
+					check_variable = { resource@steel > 0 }
+					check_variable = { step_temp < global.ht_multiplier }
+				}
+				add_resource = { type = steel amount = -1 }
+				add_to_temp_variable = { step_temp = 1 }
+			}
+		}
+		else_if = {
+			limit = { check_variable = { ht_res_temp = 6 } }
+			set_temp_variable = { step_temp = 0 }
+			while_loop_effect = {
+				limit = { 
+					check_variable = { resource@chromium > 0 }
+					check_variable = { step_temp < global.ht_multiplier }
+				}
+				add_resource = { type = chromium amount = -1 }
+				add_to_temp_variable = { step_temp = 1 }
+			}
+		}
+		else_if = {
+			limit = { check_variable = { ht_res_temp = 7 } }
+			set_temp_variable = { step_temp = 0 }
+			while_loop_effect = {
+				limit = { 
+					check_variable = { resource@coal > 0 }
+					check_variable = { step_temp < global.ht_multiplier }
+				}
+				add_resource = { type = coal amount = -1 }
+				add_to_temp_variable = { step_temp = 1 }
+			}
+		}
+	}
+}
+HT_TOGGLE_EXTRA_WINDOW = {
+	if = { 
+		limit = { check_variable = { ht_extra_window_var = ht_extra_temp } }
+		set_variable = { ht_extra_window_var = 0 }
+	}
+	else = {
+		set_variable = { ht_extra_window_var = ht_extra_temp }
+	}
+}
+HT_BUILD_IN_STATE = {
+	for_each_scope_loop = {
+		array = global.ht_marked_states
+		if = { 
+			limit = { check_variable = { v = 1 } }
+			add_building_construction = {
+				type = industrial_complex
+				level = global.ht_multiplier
+				instant_build = yes
+			}
+		}
+		else_if = {
+			limit = { check_variable = { v = 2 } }
+			add_building_construction = {
+				type = arms_factory
+				level = global.ht_multiplier
+				instant_build = yes
+			}
+		}
+		else_if = {
+			limit = { check_variable = { v = 3 } }
+			add_building_construction = {
+				type = infrastructure
+				level = global.ht_multiplier
+				instant_build = yes
+			}
+		}
+		else_if = {
+			limit = { check_variable = { v = 4 } is_coastal = yes }
+			add_building_construction = {
+				type = dockyard
+				level = global.ht_multiplier
+				instant_build = yes
+			}
+		}
+		else_if = {
+			limit = { check_variable = { v = 5 } }
+			add_building_construction = {
+				type = air_base
+				level = global.ht_multiplier
+				instant_build = yes
+			}
+		}
+		else_if = {
+			limit = { check_variable = { v = 9 } }
+			add_building_construction = {
+				type = anti_air_building
+				level = global.ht_multiplier
+				instant_build = yes
+			}
+		}
+		else_if = {
+			limit = { check_variable = { v = 10 } }
+			add_building_construction = {
+				type = synthetic_refinery
+				level = global.ht_multiplier
+				instant_build = yes
+			}
+		}
+		else_if = {
+			limit = { check_variable = { v = 11 } }
+			add_building_construction = {
+				type = radar_station
+				level = global.ht_multiplier
+				instant_build = yes
+			}
+		}
+		else_if = {
+			limit = { check_variable = { v = 12 } }
+			add_building_construction = {
+				type = rocket_site
+				level = global.ht_multiplier
+				instant_build = yes
+			}
+		}
+		else_if = {
+			limit = { check_variable = { v = 13 } }
+			add_building_construction = {
+				type = nuclear_reactor
+				level = global.ht_multiplier
+				instant_build = yes
+			}
+		}
+		else_if = {
+			limit = { check_variable = { v = 14 } }
+			add_building_construction = {
+				type = fuel_silo
+				level = global.ht_multiplier
+				instant_build = yes
+			}
+		}
+		else_if = {
+			limit = { check_variable = { v = 23 } }
+			add_building_construction = {
+				type = stronghold_network
+				level = global.ht_multiplier
+				instant_build = yes
+			}
+		}
+		else_if = {
+			limit = { check_variable = { v = 24 } }
+			add_building_construction = {
+				type = mega_gun_emplacement
+				level = global.ht_multiplier
+				instant_build = yes
+			}
+		}
+		else_if = {
+			limit = { check_variable = { v = 27 } }
+			add_building_construction = {
+				type = commercial_nuclear_reactor
+				level = global.ht_multiplier
+				instant_build = yes
+			}
+		}
+		else_if = {
+			limit = { check_variable = { v = 30 } }
+			add_building_construction = {
+				type = energy_infrastructure
+				level = global.ht_multiplier
+				instant_build = yes
+			}
+		}
+		else_if = {
+			limit = { check_variable = { v = 31 } }
+			add_building_construction = {
+				type = industrial_infrastructure
+				level = global.ht_multiplier
+				instant_build = yes
+			}
+		}
+		else_if = {
+			limit = { check_variable = { v = 17 } HT_HAS_ANY_STATE_FACILITY = no is_owned_by = ROOT }
+			construct_building_in_random_province = {
+				air_facility = 1
+			}
+		}
+		else_if = {
+			limit = { check_variable = { v = 18 } is_coastal = yes HT_HAS_ANY_STATE_FACILITY = no is_owned_by = ROOT }
+			construct_building_in_random_province = {
+				naval_facility = 1
+			}
+		}
+		else_if = {
+			limit = { check_variable = { v = 19 } HT_HAS_ANY_STATE_FACILITY = no is_owned_by = ROOT }
+			construct_building_in_random_province = {
+				land_facility = 1
+			}
+		}
+		else_if = {
+			limit = { check_variable = { v = 20 } HT_HAS_ANY_STATE_FACILITY = no is_owned_by = ROOT }
+			construct_building_in_random_province = {
+				nuclear_facility = 1
+			}
+		}
+	}
+}
+HT_REMOVE_IN_STATE = {
+	for_each_scope_loop = {
+		array = global.ht_marked_states
+		if = { 
+			limit = { check_variable = { v = 1 } }
+			remove_building = {
+				type = industrial_complex
+				level = global.ht_multiplier
+			}
+		}
+		else_if = {
+			limit = { check_variable = { v = 2 } }
+			remove_building = {
+				type = arms_factory
+				level = global.ht_multiplier
+			}
+		}
+		else_if = {
+			limit = { check_variable = { v = 3 } }
+			remove_building = {
+				type = infrastructure
+				level = global.ht_multiplier
+			}
+		}
+		else_if = {
+			limit = { check_variable = { v = 4 } is_coastal = yes }
+			remove_building = {
+				type = dockyard
+				level = global.ht_multiplier
+			}
+		}
+		else_if = {
+			limit = { check_variable = { v = 5 } }
+			remove_building = {
+				type = air_base
+				level = global.ht_multiplier
+			}
+		}
+		else_if = {
+			limit = { check_variable = { v = 9 } }
+			remove_building = {
+				type = anti_air_building
+				level = global.ht_multiplier
+			}
+		}
+		else_if = {
+			limit = { check_variable = { v = 10 } }
+			remove_building = {
+				type = synthetic_refinery
+				level = global.ht_multiplier
+			}
+		}
+		else_if = {
+			limit = { check_variable = { v = 11 } }
+			remove_building = {
+				type = radar_station
+				level = global.ht_multiplier
+			}
+		}
+		else_if = {
+			limit = { check_variable = { v = 12 } }
+			remove_building = {
+				type = rocket_site
+				level = global.ht_multiplier
+			}
+		}
+		else_if = {
+			limit = { check_variable = { v = 13 } }
+			remove_building = {
+				type = nuclear_reactor
+				level = global.ht_multiplier
+			}
+		}
+		else_if = {
+			limit = { check_variable = { v = 14 } }
+			remove_building = {
+				type = fuel_silo
+				level = global.ht_multiplier
+			}
+		}
+		else_if = {
+			limit = { check_variable = { v = 23 } }
+			remove_building = {
+				type = stronghold_network
+				level = global.ht_multiplier
+			}
+		}
+		else_if = {
+			limit = { check_variable = { v = 24 } }
+			remove_building = {
+				type = mega_gun_emplacement
+				level = global.ht_multiplier
+			}
+		}
+		else_if = {
+			limit = { check_variable = { v = 27 } }
+			remove_building = {
+				type = commercial_nuclear_reactor
+				level = global.ht_multiplier
+			}
+		}
+		else_if = {
+			limit = { check_variable = { v = 30 } }
+			remove_building = {
+				type = energy_infrastructure
+				level = global.ht_multiplier
+			}
+		}
+		else_if = {
+			limit = { check_variable = { v = 31 } }
+			remove_building = {
+				type = industrial_infrastructure
+				level = global.ht_multiplier
+			}
+		}
+		# Ahhh almost almost
+		# else_if = {
+		# 	limit = { check_variable = { v = 17 } HT_HAS_ANY_STATE_FACILITY = yes }
+		# 	remove_building = {
+		# 		tags = facility
+		# 		level = 1
+		# 	}
+		# }
+		# else_if = {
+		# 	limit = { check_variable = { v = 18 } is_coastal = yes HT_HAS_ANY_STATE_FACILITY = yes }
+		# 	remove_building = {
+		# 		tags = facility
+		# 		level = 1
+		# 	}
+		# }
+		# else_if = {
+		# 	limit = { check_variable = { v = 19 } HT_HAS_ANY_STATE_FACILITY = yes }
+		# 	remove_building = {
+		# 		tags = facility
+		# 		level = 1
+		# 	}
+		# }
+		# else_if = {
+		# 	limit = { check_variable = { v = 20 } HT_HAS_ANY_STATE_FACILITY = yes }
+		# 	remove_building = {
+		# 		tags = facility
+		# 		level = 1
+		# 	}
+		# }
+	}
+}
+HT_GIVE_RR = {
+	for_each_scope_loop = {
+		array = global.ht_marked_states
+		CONTROLLER = {
+			if = {
+				limit = { check_variable = { v = 1 } }
+				give_resource_rights = {
+					receiver = global.ht_select_target_var
+					state = PREV
+					resources = { oil }
+				}
+			}
+			else_if = {
+				limit = { check_variable = { v = 2 } }
+				give_resource_rights = {
+					receiver = global.ht_select_target_var
+					state = PREV
+					resources = { aluminium }
+				}
+			}
+			else_if = {
+				limit = { check_variable = { v = 3 } }
+				give_resource_rights = {
+					receiver = global.ht_select_target_var
+					state = PREV
+					resources = { rubber }
+				}
+			}
+			else_if = {
+				limit = { check_variable = { v = 4 } }
+				give_resource_rights = {
+					receiver = global.ht_select_target_var
+					state = PREV
+					resources = { tungsten }
+				}
+			}
+			else_if = {
+				limit = { check_variable = { v = 5 } }
+				give_resource_rights = {
+					receiver = global.ht_select_target_var
+					state = PREV
+					resources = { steel }
+				}
+			}
+			else_if = {
+				limit = { check_variable = { v = 6 } }
+				give_resource_rights = {
+					receiver = global.ht_select_target_var
+					state = PREV
+					resources = { chromium }
+				}
+			}
+			else_if = {
+				limit = { check_variable = { v = 7 } }
+				give_resource_rights = {
+					receiver = global.ht_select_target_var
+					state = PREV
+					resources = { coal }
+				}
+			}
+			else = {
+				give_resource_rights = {
+					receiver = global.ht_select_target_var
+					state = PREV
+				}
+			}
+		}
+	}
+}
+HT_REMOVE_RR = {
+	if = {
+		limit = { HT_CHECK_STATE = no }
+		every_country = { 
+			limit = {
+				OR = {
+					has_resources_rights = { state = PREV resources = { oil } } 
+					has_resources_rights = { state = PREV resources = { aluminium } } 
+					has_resources_rights = { state = PREV resources = { rubber } } 
+					has_resources_rights = { state = PREV resources = { tungsten } } 
+					has_resources_rights = { state = PREV resources = { steel } } 
+					has_resources_rights = { state = PREV resources = { chromium } } 
+					has_resources_rights = { state = PREV resources = { coal } } 
+				}
+			} 
+			remove_resource_rights = PREV
+		}
+	}
+	else = {
+		for_each_scope_loop = {
+			array = global.ht_marked_states
+			every_country = { 
+				limit = {
+					OR = {
+						has_resources_rights = { state = PREV resources = { oil } } 
+						has_resources_rights = { state = PREV resources = { aluminium } } 
+						has_resources_rights = { state = PREV resources = { rubber } } 
+						has_resources_rights = { state = PREV resources = { tungsten } } 
+						has_resources_rights = { state = PREV resources = { steel } } 
+						has_resources_rights = { state = PREV resources = { chromium } } 
+						has_resources_rights = { state = PREV resources = { coal } } 
+					}
+				} 
+				remove_resource_rights = PREV
+			}
+		}
+	}
+}

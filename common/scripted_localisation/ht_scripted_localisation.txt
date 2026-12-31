@@ -1,0 +1,365 @@
+defined_text = {
+	name = HT_GET_TARGET_NAME
+
+	text = {
+		trigger = {
+			NOT = { check_variable = { global.ht_select_target_var = 0 } }
+		}
+		localization_key = "[?global.ht_select_target_var.GetNameWithFlag]"
+	}
+	text = {
+		trigger = {
+			check_variable = { global.ht_select_target_var = 0 }
+		}
+		localization_key = ht_select_text_dummy
+	}
+}
+defined_text = {
+	name = HT_GET_RECEIVER_NAME
+
+	text = {
+		trigger = {
+			NOT = { check_variable = { global.ht_select_receiver_var = 0 } }
+		}
+		localization_key = "[?global.ht_select_receiver_var.GetNameWithFlag]"
+	}
+	text = {
+		trigger = {
+			check_variable = { global.ht_select_receiver_var = 0 }
+		}
+		localization_key = ht_select_text_dummy
+	}
+}
+defined_text = {
+	name = HT_GET_CURRENT_BUFF_IMAGE
+
+	text = {
+		trigger = {
+			NOT = { check_variable = { global.ht_select_current_buff = 0 } }
+		}
+		localization_key = "[?global.ht_select_current_buff.GetFlag]"
+	}
+	text = {
+		trigger = {
+			check_variable = { global.ht_select_current_buff = 0 }
+		}
+		localization_key = "[null]"
+	}
+}
+defined_text = {
+	name = HT_MARK_UNMARK_STATE_NAME
+
+	text = {
+		trigger = {
+			is_in_array = { global.ht_marked_states = THIS }
+		}
+		localization_key = HT_UNMARK_STATE_NAME
+	}
+	text = {
+		localization_key = HT_MARK_STATE_NAME
+	}
+}
+defined_text = {
+	name = GetHtBuildName
+
+	text = {
+		trigger = { check_variable = { v = 1 } }
+		localization_key = "industrial_complex"
+	}
+	text = {
+		trigger = { check_variable = { v = 2 } }
+		localization_key = "arms_factory"
+	}
+	text = {
+		trigger = { check_variable = { v = 3 } }
+		localization_key = "infrastructure"
+	}
+	text = {
+		trigger = { check_variable = { v = 4 } }
+		localization_key = "dockyard"
+	}
+	text = {
+		trigger = { check_variable = { v = 5 } }
+		localization_key = "air_base"
+	}
+	text = {
+		trigger = { check_variable = { v = 9 } }
+		localization_key = "anti_air_building"
+	}
+	text = {
+		trigger = { check_variable = { v = 10 } }
+		localization_key = "synthetic_refinery"
+	}
+	text = {
+		trigger = { check_variable = { v = 11 } }
+		localization_key = "radar_station"
+	}
+	text = {
+		trigger = { check_variable = { v = 12 } }
+		localization_key = "rocket_site"
+	}
+	text = {
+		trigger = { check_variable = { v = 13 } }
+		localization_key = "nuclear_reactor"
+	}
+	text = {
+		trigger = { check_variable = { v = 14 } }
+		localization_key = "fuel_silo"
+	}
+	text = {
+		trigger = { check_variable = { v = 17 } }
+		localization_key = "air_facility"
+	}
+	text = {
+		trigger = { check_variable = { v = 18 } }
+		localization_key = "naval_facility"
+	}
+	text = {
+		trigger = { check_variable = { v = 19 } }
+		localization_key = "land_facility"
+	}
+	text = {
+		trigger = { check_variable = { v = 20 } }
+		localization_key = "nuclear_facility"
+	}
+	text = {
+		trigger = { check_variable = { v = 23 } }
+		localization_key = "stronghold_network"
+	}
+	text = {
+		trigger = { check_variable = { v = 24 } }
+		localization_key = "mega_gun_emplacement"
+	}
+	text = {
+		trigger = { check_variable = { v = 27 } }
+		localization_key = "commercial_nuclear_reactor"
+	}
+	text = {
+		trigger = { check_variable = { v = 30 } }
+		localization_key = "energy_infrastructure"
+	}
+	text = {
+		trigger = { check_variable = { v = 31 } }
+		localization_key = "industrial_infrastructure"
+	}
+}
+defined_text = {
+	name = GetHtBuildLevel
+
+	text = {
+		trigger = { check_variable = { v = 1 } }
+		localization_key = "[?THIS.building_level@industrial_complex]"
+	}
+	text = {
+		trigger = { check_variable = { v = 2 } }
+		localization_key = "[?THIS.building_level@arms_factory]"
+	}
+	text = {
+		trigger = { check_variable = { v = 3 } }
+		localization_key = "[?THIS.building_level@infrastructure]"
+	}
+	text = {
+		trigger = { check_variable = { v = 4 } }
+		localization_key = "[?THIS.building_level@dockyard]"
+	}
+	text = {
+		trigger = { check_variable = { v = 5 } }
+		localization_key = "[?THIS.building_level@air_base]"
+	}
+	text = {
+		trigger = { check_variable = { v = 9 } }
+		localization_key = "[?THIS.building_level@anti_air_building]"
+	}
+	text = {
+		trigger = { check_variable = { v = 10 } }
+		localization_key = "[?THIS.building_level@synthetic_refinery]"
+	}
+	text = {
+		trigger = { check_variable = { v = 11 } }
+		localization_key = "[?THIS.building_level@radar_station]"
+	}
+	text = {
+		trigger = { check_variable = { v = 12 } }
+		localization_key = "[?THIS.building_level@rocket_site]"
+	}
+	text = {
+		trigger = { check_variable = { v = 13 } }
+		localization_key = "[?THIS.building_level@nuclear_reactor]"
+	}
+	text = {
+		trigger = { check_variable = { v = 14 } }
+		localization_key = "[?THIS.building_level@fuel_silo]"
+	}
+	text = {
+		trigger = { 
+			check_variable = { v = 17 } 
+			any_province_building_level = {
+                province = { all_provinces = yes }
+                building = air_facility
+                level > 0
+            }
+		}
+		localization_key = "1"
+	}
+	text = {
+		trigger = { 
+			check_variable = { v = 17 } 
+			any_province_building_level = {
+                province = { all_provinces = yes }
+                building = air_facility
+                level < 1
+            }
+		}
+		localization_key = "0"
+	}
+	text = {
+		trigger = { 
+			check_variable = { v = 18 } 
+			any_province_building_level = {
+                province = { all_provinces = yes }
+                building = naval_facility
+                level > 0
+            }
+		}
+		localization_key = "1"
+	}
+	text = {
+		trigger = { 
+			check_variable = { v = 18 } 
+			any_province_building_level = {
+                province = { all_provinces = yes }
+                building = naval_facility
+                level < 1
+            }
+		}
+		localization_key = "0"
+	}
+	text = {
+		trigger = { 
+			check_variable = { v = 19 } 
+			any_province_building_level = {
+                province = { all_provinces = yes }
+                building = land_facility
+                level > 0
+            }
+		}
+		localization_key = "1"
+	}
+	text = {
+		trigger = { 
+			check_variable = { v = 19 } 
+			any_province_building_level = {
+                province = { all_provinces = yes }
+                building = land_facility
+                level < 1
+            }
+		}
+		localization_key = "0"
+	}
+	text = {
+		trigger = { 
+			check_variable = { v = 20 } 
+			any_province_building_level = {
+                province = { all_provinces = yes }
+                building = nuclear_facility
+                level > 0
+            }
+		}
+		localization_key = "1"
+	}
+	text = {
+		trigger = { 
+			check_variable = { v = 20 } 
+			any_province_building_level = {
+                province = { all_provinces = yes }
+                building = nuclear_facility
+                level < 1
+            }
+		}
+		localization_key = "0"
+	}
+	text = {
+		trigger = { check_variable = { v = 23 } }
+		localization_key = "[?THIS.building_level@stronghold_network]"
+	}
+	text = {
+		trigger = { check_variable = { v = 24 } }
+		localization_key = "[?THIS.building_level@mega_gun_emplacement]"
+	}
+	text = {
+		trigger = { check_variable = { v = 27 } }
+		localization_key = "[?THIS.building_level@commercial_nuclear_reactor]"
+	}
+	text = {
+		trigger = { check_variable = { v = 30 } }
+		localization_key = "[?THIS.building_level@energy_infrastructure]"
+	}
+	text = {
+		trigger = { check_variable = { v = 31 } }
+		localization_key = "[?THIS.building_level@industrial_infrastructure]"
+	}
+}
+defined_text = {
+	name = GetExtraTT
+
+	text = { 
+		trigger = { OR = { check_variable = { v = 17 } check_variable = { v = 18 } check_variable = { v = 19 } check_variable = { v = 20 }  } }
+		localization_key = ht_build_state_facility_extra_tt
+	}
+}
+defined_text = {
+	name = HT_CHECK_CURRENT_RIGHTS
+
+	text = {
+		trigger = {
+			NOT = { check_variable = { temp_flag = 0 } }
+		}
+		localization_key = "[?temp_flag.GetFlag]"
+	}
+	text = {
+		localization_key = "[null]"
+	}
+}
+defined_text = {
+	name = GetHtRR
+
+	text = {
+		trigger = { check_variable = { v = 1 } }
+		localization_key = "state_resource_oil"
+	}
+	text = {
+		trigger = { check_variable = { v = 2 } }
+		localization_key = "state_resource_aluminium"
+	}
+	text = {
+		trigger = { check_variable = { v = 3 } }
+		localization_key = "state_resource_rubber"
+	}
+	text = {
+		trigger = { check_variable = { v = 4 } }
+		localization_key = "state_resource_tungsten"
+	}
+	text = {
+		trigger = { check_variable = { v = 5 } }
+		localization_key = "state_resource_steel"
+	}
+	text = {
+		trigger = { check_variable = { v = 6 } }
+		localization_key = "state_resource_chromium"
+	}
+	text = {
+		trigger = { check_variable = { v = 7 } }
+		localization_key = "state_resource_coal"
+	}
+}
+defined_text = {
+	name = CheckHtSelectedCountry
+
+	text = {
+		trigger = { NOT = { check_variable = { global.ht_select_target_var = 0 } } }
+		localization_key = " [?global.ht_select_target_var.GetName]"
+	}
+	text = {
+		localization_key = ""
+	}
+}

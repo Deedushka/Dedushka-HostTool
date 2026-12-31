@@ -1,0 +1,111 @@
+HT_MULTIPLIER_TRIGGER = {
+    OR = {
+        check_variable = { global.ht_multiplier = 1 }
+        check_variable = { global.ht_multiplier = ht_MULTIPLIER_temp }
+    }
+}
+HT_CHECK_STATE_ARRAY = {
+    if = {
+        limit = {
+            is_in_array = { global.ht_marked_states = THIS }
+        }
+        set_temp_variable = { check_state_temp = 2 }
+    }
+    else = {
+        set_temp_variable = { check_state_temp = 1 }
+    }
+}
+HT_CHECK_STATE_TARGET = {
+    NOT = { check_variable = { global.ht_select_target_var = 0 } } 
+    NOT = { check_variable = { global.ht_marked_states^num = 0 } }
+}
+HT_CHECK_STATE = {
+    NOT = { check_variable = { global.ht_marked_states^num = 0 } }
+}
+HT_TOGGLE_EXTRA_WINDOW_CHECK = {
+    if = {
+        limit = { check_variable = { ht_extra_window_var = ht_tab_temp } }
+        set_temp_variable = { ht_frame_res = 1 }
+    }
+    else = {
+        set_temp_variable = { ht_frame_res = 2 }
+    }
+}
+HT_HAS_ANY_STATE_FACILITY = {
+    OR = {
+        any_province_building_level = {
+            province = { all_provinces = yes }
+            building = nuclear_facility
+            level > 0
+        }
+        any_province_building_level = {
+            province = { all_provinces = yes }
+            building = naval_facility
+            level > 0
+        }
+        any_province_building_level = {
+            province = { all_provinces = yes }
+            building = air_facility
+            level > 0
+        }
+        any_province_building_level = {
+            province = { all_provinces = yes }
+            building = land_facility
+            level > 0
+        }
+    }
+}
+HT_DONT_WORKING_BUILDING_DEL = {
+    NOT = {
+        OR = {
+            check_variable = { v = 17 }
+            check_variable = { v = 18 }
+            check_variable = { v = 19 }
+            check_variable = { v = 20 }
+        }
+    }
+}
+HT_CHECK_RESOURCE_FLAG = {
+    if = {
+        limit = {
+            check_variable = { v = 1 }
+        }
+        any_country = { has_resources_rights = { state = PREV resources = { oil } } PREV = { NOT = { is_controlled_by = PREV } set_temp_variable = { temp_flag = PREV } } }
+    }
+    else_if = {
+        limit = {
+            check_variable = { v = 2 }
+        }
+        any_country = { has_resources_rights = { state = PREV resources = { aluminium } } PREV = { NOT = { is_controlled_by = PREV } set_temp_variable = { temp_flag = PREV } } }
+    }
+    else_if = {
+        limit = {
+            check_variable = { v = 3 }
+        }
+        any_country = { has_resources_rights = { state = PREV resources = { rubber } } PREV = { NOT = { is_controlled_by = PREV } set_temp_variable = { temp_flag = PREV } } }
+    }
+    else_if = {
+        limit = {
+            check_variable = { v = 4 }
+        }
+        any_country = { has_resources_rights = { state = PREV resources = { tungsten } } PREV = { NOT = { is_controlled_by = PREV } set_temp_variable = { temp_flag = PREV } } }
+    }
+    else_if = {
+        limit = {
+            check_variable = { v = 5 }
+        }
+        any_country = { has_resources_rights = { state = PREV resources = { steel } } PREV = { NOT = { is_controlled_by = PREV } set_temp_variable = { temp_flag = PREV } } }
+    }
+    else_if = {
+        limit = {
+            check_variable = { v = 6 }
+        }
+        any_country = { has_resources_rights = { state = PREV resources = { chromium } } PREV = { NOT = { is_controlled_by = PREV } set_temp_variable = { temp_flag = PREV } } }
+    }
+    else_if = {
+        limit = {
+            check_variable = { v = 7 }
+        }
+        any_country = { has_resources_rights = { state = PREV resources = { coal } } PREV = { NOT = { is_controlled_by = PREV } set_temp_variable = { temp_flag = PREV } } }
+    }
+}

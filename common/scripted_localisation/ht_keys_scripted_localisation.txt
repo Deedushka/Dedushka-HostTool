@@ -1,0 +1,4366 @@
+defined_text = {
+	name = GetHtChar0
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^0 = 97 } }
+		localization_key = "q"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^0 = 65 } }
+		localization_key = "Q"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^0 = 98 } }
+		localization_key = "w"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^0 = 66 } }
+		localization_key = "W"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^0 = 99 } }
+		localization_key = "e"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^0 = 67 } }
+		localization_key = "E"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^0 = 100 } }
+		localization_key = "r"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^0 = 68 } }
+		localization_key = "R"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^0 = 101 } }
+		localization_key = "t"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^0 = 69 } }
+		localization_key = "T"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^0 = 102 } }
+		localization_key = "y"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^0 = 70 } }
+		localization_key = "Y"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^0 = 103 } }
+		localization_key = "u"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^0 = 71 } }
+		localization_key = "U"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^0 = 104 } }
+		localization_key = "i"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^0 = 72 } }
+		localization_key = "I"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^0 = 105 } }
+		localization_key = "o"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^0 = 73 } }
+		localization_key = "O"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^0 = 106 } }
+		localization_key = "p"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^0 = 74 } }
+		localization_key = "P"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^0 = 107 } }
+		localization_key = "a"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^0 = 75 } }
+		localization_key = "A"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^0 = 108 } }
+		localization_key = "s"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^0 = 76 } }
+		localization_key = "S"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^0 = 109 } }
+		localization_key = "d"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^0 = 77 } }
+		localization_key = "D"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^0 = 110 } }
+		localization_key = "f"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^0 = 78 } }
+		localization_key = "F"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^0 = 111 } }
+		localization_key = "g"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^0 = 79 } }
+		localization_key = "G"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^0 = 112 } }
+		localization_key = "h"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^0 = 80 } }
+		localization_key = "H"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^0 = 113 } }
+		localization_key = "j"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^0 = 81 } }
+		localization_key = "J"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^0 = 114 } }
+		localization_key = "k"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^0 = 82 } }
+		localization_key = "K"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^0 = 115 } }
+		localization_key = "l"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^0 = 83 } }
+		localization_key = "L"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^0 = 116 } }
+		localization_key = "z"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^0 = 84 } }
+		localization_key = "Z"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^0 = 117 } }
+		localization_key = "x"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^0 = 85 } }
+		localization_key = "X"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^0 = 118 } }
+		localization_key = "c"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^0 = 86 } }
+		localization_key = "C"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^0 = 119 } }
+		localization_key = "v"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^0 = 87 } }
+		localization_key = "V"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^0 = 120 } }
+		localization_key = "b"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^0 = 88 } }
+		localization_key = "B"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^0 = 121 } }
+		localization_key = "n"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^0 = 89 } }
+		localization_key = "N"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^0 = 122 } }
+		localization_key = "m"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^0 = 90 } }
+		localization_key = "M"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^0 = 32 } }
+		localization_key = " "
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetHtChar1
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^1 = 97 } }
+		localization_key = "q"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^1 = 65 } }
+		localization_key = "Q"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^1 = 98 } }
+		localization_key = "w"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^1 = 66 } }
+		localization_key = "W"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^1 = 99 } }
+		localization_key = "e"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^1 = 67 } }
+		localization_key = "E"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^1 = 100 } }
+		localization_key = "r"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^1 = 68 } }
+		localization_key = "R"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^1 = 101 } }
+		localization_key = "t"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^1 = 69 } }
+		localization_key = "T"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^1 = 102 } }
+		localization_key = "y"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^1 = 70 } }
+		localization_key = "Y"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^1 = 103 } }
+		localization_key = "u"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^1 = 71 } }
+		localization_key = "U"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^1 = 104 } }
+		localization_key = "i"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^1 = 72 } }
+		localization_key = "I"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^1 = 105 } }
+		localization_key = "o"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^1 = 73 } }
+		localization_key = "O"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^1 = 106 } }
+		localization_key = "p"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^1 = 74 } }
+		localization_key = "P"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^1 = 107 } }
+		localization_key = "a"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^1 = 75 } }
+		localization_key = "A"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^1 = 108 } }
+		localization_key = "s"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^1 = 76 } }
+		localization_key = "S"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^1 = 109 } }
+		localization_key = "d"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^1 = 77 } }
+		localization_key = "D"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^1 = 110 } }
+		localization_key = "f"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^1 = 78 } }
+		localization_key = "F"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^1 = 111 } }
+		localization_key = "g"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^1 = 79 } }
+		localization_key = "G"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^1 = 112 } }
+		localization_key = "h"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^1 = 80 } }
+		localization_key = "H"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^1 = 113 } }
+		localization_key = "j"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^1 = 81 } }
+		localization_key = "J"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^1 = 114 } }
+		localization_key = "k"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^1 = 82 } }
+		localization_key = "K"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^1 = 115 } }
+		localization_key = "l"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^1 = 83 } }
+		localization_key = "L"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^1 = 116 } }
+		localization_key = "z"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^1 = 84 } }
+		localization_key = "Z"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^1 = 117 } }
+		localization_key = "x"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^1 = 85 } }
+		localization_key = "X"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^1 = 118 } }
+		localization_key = "c"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^1 = 86 } }
+		localization_key = "C"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^1 = 119 } }
+		localization_key = "v"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^1 = 87 } }
+		localization_key = "V"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^1 = 120 } }
+		localization_key = "b"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^1 = 88 } }
+		localization_key = "B"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^1 = 121 } }
+		localization_key = "n"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^1 = 89 } }
+		localization_key = "N"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^1 = 122 } }
+		localization_key = "m"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^1 = 90 } }
+		localization_key = "M"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^1 = 32 } }
+		localization_key = " "
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetHtChar2
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^2 = 97 } }
+		localization_key = "q"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^2 = 65 } }
+		localization_key = "Q"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^2 = 98 } }
+		localization_key = "w"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^2 = 66 } }
+		localization_key = "W"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^2 = 99 } }
+		localization_key = "e"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^2 = 67 } }
+		localization_key = "E"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^2 = 100 } }
+		localization_key = "r"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^2 = 68 } }
+		localization_key = "R"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^2 = 101 } }
+		localization_key = "t"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^2 = 69 } }
+		localization_key = "T"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^2 = 102 } }
+		localization_key = "y"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^2 = 70 } }
+		localization_key = "Y"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^2 = 103 } }
+		localization_key = "u"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^2 = 71 } }
+		localization_key = "U"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^2 = 104 } }
+		localization_key = "i"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^2 = 72 } }
+		localization_key = "I"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^2 = 105 } }
+		localization_key = "o"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^2 = 73 } }
+		localization_key = "O"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^2 = 106 } }
+		localization_key = "p"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^2 = 74 } }
+		localization_key = "P"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^2 = 107 } }
+		localization_key = "a"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^2 = 75 } }
+		localization_key = "A"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^2 = 108 } }
+		localization_key = "s"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^2 = 76 } }
+		localization_key = "S"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^2 = 109 } }
+		localization_key = "d"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^2 = 77 } }
+		localization_key = "D"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^2 = 110 } }
+		localization_key = "f"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^2 = 78 } }
+		localization_key = "F"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^2 = 111 } }
+		localization_key = "g"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^2 = 79 } }
+		localization_key = "G"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^2 = 112 } }
+		localization_key = "h"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^2 = 80 } }
+		localization_key = "H"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^2 = 113 } }
+		localization_key = "j"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^2 = 81 } }
+		localization_key = "J"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^2 = 114 } }
+		localization_key = "k"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^2 = 82 } }
+		localization_key = "K"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^2 = 115 } }
+		localization_key = "l"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^2 = 83 } }
+		localization_key = "L"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^2 = 116 } }
+		localization_key = "z"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^2 = 84 } }
+		localization_key = "Z"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^2 = 117 } }
+		localization_key = "x"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^2 = 85 } }
+		localization_key = "X"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^2 = 118 } }
+		localization_key = "c"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^2 = 86 } }
+		localization_key = "C"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^2 = 119 } }
+		localization_key = "v"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^2 = 87 } }
+		localization_key = "V"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^2 = 120 } }
+		localization_key = "b"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^2 = 88 } }
+		localization_key = "B"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^2 = 121 } }
+		localization_key = "n"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^2 = 89 } }
+		localization_key = "N"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^2 = 122 } }
+		localization_key = "m"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^2 = 90 } }
+		localization_key = "M"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^2 = 32 } }
+		localization_key = " "
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetHtChar3
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^3 = 97 } }
+		localization_key = "q"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^3 = 65 } }
+		localization_key = "Q"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^3 = 98 } }
+		localization_key = "w"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^3 = 66 } }
+		localization_key = "W"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^3 = 99 } }
+		localization_key = "e"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^3 = 67 } }
+		localization_key = "E"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^3 = 100 } }
+		localization_key = "r"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^3 = 68 } }
+		localization_key = "R"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^3 = 101 } }
+		localization_key = "t"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^3 = 69 } }
+		localization_key = "T"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^3 = 102 } }
+		localization_key = "y"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^3 = 70 } }
+		localization_key = "Y"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^3 = 103 } }
+		localization_key = "u"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^3 = 71 } }
+		localization_key = "U"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^3 = 104 } }
+		localization_key = "i"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^3 = 72 } }
+		localization_key = "I"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^3 = 105 } }
+		localization_key = "o"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^3 = 73 } }
+		localization_key = "O"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^3 = 106 } }
+		localization_key = "p"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^3 = 74 } }
+		localization_key = "P"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^3 = 107 } }
+		localization_key = "a"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^3 = 75 } }
+		localization_key = "A"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^3 = 108 } }
+		localization_key = "s"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^3 = 76 } }
+		localization_key = "S"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^3 = 109 } }
+		localization_key = "d"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^3 = 77 } }
+		localization_key = "D"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^3 = 110 } }
+		localization_key = "f"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^3 = 78 } }
+		localization_key = "F"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^3 = 111 } }
+		localization_key = "g"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^3 = 79 } }
+		localization_key = "G"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^3 = 112 } }
+		localization_key = "h"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^3 = 80 } }
+		localization_key = "H"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^3 = 113 } }
+		localization_key = "j"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^3 = 81 } }
+		localization_key = "J"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^3 = 114 } }
+		localization_key = "k"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^3 = 82 } }
+		localization_key = "K"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^3 = 115 } }
+		localization_key = "l"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^3 = 83 } }
+		localization_key = "L"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^3 = 116 } }
+		localization_key = "z"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^3 = 84 } }
+		localization_key = "Z"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^3 = 117 } }
+		localization_key = "x"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^3 = 85 } }
+		localization_key = "X"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^3 = 118 } }
+		localization_key = "c"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^3 = 86 } }
+		localization_key = "C"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^3 = 119 } }
+		localization_key = "v"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^3 = 87 } }
+		localization_key = "V"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^3 = 120 } }
+		localization_key = "b"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^3 = 88 } }
+		localization_key = "B"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^3 = 121 } }
+		localization_key = "n"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^3 = 89 } }
+		localization_key = "N"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^3 = 122 } }
+		localization_key = "m"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^3 = 90 } }
+		localization_key = "M"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^3 = 32 } }
+		localization_key = " "
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetHtChar4
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^4 = 97 } }
+		localization_key = "q"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^4 = 65 } }
+		localization_key = "Q"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^4 = 98 } }
+		localization_key = "w"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^4 = 66 } }
+		localization_key = "W"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^4 = 99 } }
+		localization_key = "e"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^4 = 67 } }
+		localization_key = "E"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^4 = 100 } }
+		localization_key = "r"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^4 = 68 } }
+		localization_key = "R"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^4 = 101 } }
+		localization_key = "t"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^4 = 69 } }
+		localization_key = "T"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^4 = 102 } }
+		localization_key = "y"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^4 = 70 } }
+		localization_key = "Y"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^4 = 103 } }
+		localization_key = "u"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^4 = 71 } }
+		localization_key = "U"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^4 = 104 } }
+		localization_key = "i"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^4 = 72 } }
+		localization_key = "I"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^4 = 105 } }
+		localization_key = "o"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^4 = 73 } }
+		localization_key = "O"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^4 = 106 } }
+		localization_key = "p"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^4 = 74 } }
+		localization_key = "P"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^4 = 107 } }
+		localization_key = "a"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^4 = 75 } }
+		localization_key = "A"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^4 = 108 } }
+		localization_key = "s"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^4 = 76 } }
+		localization_key = "S"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^4 = 109 } }
+		localization_key = "d"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^4 = 77 } }
+		localization_key = "D"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^4 = 110 } }
+		localization_key = "f"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^4 = 78 } }
+		localization_key = "F"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^4 = 111 } }
+		localization_key = "g"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^4 = 79 } }
+		localization_key = "G"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^4 = 112 } }
+		localization_key = "h"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^4 = 80 } }
+		localization_key = "H"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^4 = 113 } }
+		localization_key = "j"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^4 = 81 } }
+		localization_key = "J"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^4 = 114 } }
+		localization_key = "k"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^4 = 82 } }
+		localization_key = "K"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^4 = 115 } }
+		localization_key = "l"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^4 = 83 } }
+		localization_key = "L"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^4 = 116 } }
+		localization_key = "z"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^4 = 84 } }
+		localization_key = "Z"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^4 = 117 } }
+		localization_key = "x"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^4 = 85 } }
+		localization_key = "X"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^4 = 118 } }
+		localization_key = "c"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^4 = 86 } }
+		localization_key = "C"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^4 = 119 } }
+		localization_key = "v"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^4 = 87 } }
+		localization_key = "V"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^4 = 120 } }
+		localization_key = "b"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^4 = 88 } }
+		localization_key = "B"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^4 = 121 } }
+		localization_key = "n"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^4 = 89 } }
+		localization_key = "N"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^4 = 122 } }
+		localization_key = "m"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^4 = 90 } }
+		localization_key = "M"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^4 = 32 } }
+		localization_key = " "
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetHtChar5
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^5 = 97 } }
+		localization_key = "q"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^5 = 65 } }
+		localization_key = "Q"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^5 = 98 } }
+		localization_key = "w"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^5 = 66 } }
+		localization_key = "W"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^5 = 99 } }
+		localization_key = "e"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^5 = 67 } }
+		localization_key = "E"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^5 = 100 } }
+		localization_key = "r"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^5 = 68 } }
+		localization_key = "R"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^5 = 101 } }
+		localization_key = "t"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^5 = 69 } }
+		localization_key = "T"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^5 = 102 } }
+		localization_key = "y"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^5 = 70 } }
+		localization_key = "Y"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^5 = 103 } }
+		localization_key = "u"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^5 = 71 } }
+		localization_key = "U"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^5 = 104 } }
+		localization_key = "i"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^5 = 72 } }
+		localization_key = "I"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^5 = 105 } }
+		localization_key = "o"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^5 = 73 } }
+		localization_key = "O"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^5 = 106 } }
+		localization_key = "p"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^5 = 74 } }
+		localization_key = "P"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^5 = 107 } }
+		localization_key = "a"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^5 = 75 } }
+		localization_key = "A"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^5 = 108 } }
+		localization_key = "s"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^5 = 76 } }
+		localization_key = "S"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^5 = 109 } }
+		localization_key = "d"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^5 = 77 } }
+		localization_key = "D"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^5 = 110 } }
+		localization_key = "f"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^5 = 78 } }
+		localization_key = "F"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^5 = 111 } }
+		localization_key = "g"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^5 = 79 } }
+		localization_key = "G"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^5 = 112 } }
+		localization_key = "h"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^5 = 80 } }
+		localization_key = "H"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^5 = 113 } }
+		localization_key = "j"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^5 = 81 } }
+		localization_key = "J"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^5 = 114 } }
+		localization_key = "k"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^5 = 82 } }
+		localization_key = "K"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^5 = 115 } }
+		localization_key = "l"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^5 = 83 } }
+		localization_key = "L"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^5 = 116 } }
+		localization_key = "z"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^5 = 84 } }
+		localization_key = "Z"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^5 = 117 } }
+		localization_key = "x"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^5 = 85 } }
+		localization_key = "X"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^5 = 118 } }
+		localization_key = "c"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^5 = 86 } }
+		localization_key = "C"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^5 = 119 } }
+		localization_key = "v"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^5 = 87 } }
+		localization_key = "V"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^5 = 120 } }
+		localization_key = "b"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^5 = 88 } }
+		localization_key = "B"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^5 = 121 } }
+		localization_key = "n"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^5 = 89 } }
+		localization_key = "N"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^5 = 122 } }
+		localization_key = "m"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^5 = 90 } }
+		localization_key = "M"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^5 = 32 } }
+		localization_key = " "
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetHtChar6
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^6 = 97 } }
+		localization_key = "q"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^6 = 65 } }
+		localization_key = "Q"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^6 = 98 } }
+		localization_key = "w"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^6 = 66 } }
+		localization_key = "W"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^6 = 99 } }
+		localization_key = "e"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^6 = 67 } }
+		localization_key = "E"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^6 = 100 } }
+		localization_key = "r"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^6 = 68 } }
+		localization_key = "R"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^6 = 101 } }
+		localization_key = "t"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^6 = 69 } }
+		localization_key = "T"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^6 = 102 } }
+		localization_key = "y"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^6 = 70 } }
+		localization_key = "Y"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^6 = 103 } }
+		localization_key = "u"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^6 = 71 } }
+		localization_key = "U"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^6 = 104 } }
+		localization_key = "i"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^6 = 72 } }
+		localization_key = "I"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^6 = 105 } }
+		localization_key = "o"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^6 = 73 } }
+		localization_key = "O"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^6 = 106 } }
+		localization_key = "p"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^6 = 74 } }
+		localization_key = "P"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^6 = 107 } }
+		localization_key = "a"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^6 = 75 } }
+		localization_key = "A"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^6 = 108 } }
+		localization_key = "s"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^6 = 76 } }
+		localization_key = "S"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^6 = 109 } }
+		localization_key = "d"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^6 = 77 } }
+		localization_key = "D"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^6 = 110 } }
+		localization_key = "f"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^6 = 78 } }
+		localization_key = "F"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^6 = 111 } }
+		localization_key = "g"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^6 = 79 } }
+		localization_key = "G"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^6 = 112 } }
+		localization_key = "h"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^6 = 80 } }
+		localization_key = "H"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^6 = 113 } }
+		localization_key = "j"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^6 = 81 } }
+		localization_key = "J"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^6 = 114 } }
+		localization_key = "k"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^6 = 82 } }
+		localization_key = "K"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^6 = 115 } }
+		localization_key = "l"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^6 = 83 } }
+		localization_key = "L"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^6 = 116 } }
+		localization_key = "z"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^6 = 84 } }
+		localization_key = "Z"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^6 = 117 } }
+		localization_key = "x"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^6 = 85 } }
+		localization_key = "X"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^6 = 118 } }
+		localization_key = "c"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^6 = 86 } }
+		localization_key = "C"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^6 = 119 } }
+		localization_key = "v"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^6 = 87 } }
+		localization_key = "V"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^6 = 120 } }
+		localization_key = "b"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^6 = 88 } }
+		localization_key = "B"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^6 = 121 } }
+		localization_key = "n"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^6 = 89 } }
+		localization_key = "N"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^6 = 122 } }
+		localization_key = "m"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^6 = 90 } }
+		localization_key = "M"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^6 = 32 } }
+		localization_key = " "
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetHtChar7
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^7 = 97 } }
+		localization_key = "q"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^7 = 65 } }
+		localization_key = "Q"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^7 = 98 } }
+		localization_key = "w"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^7 = 66 } }
+		localization_key = "W"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^7 = 99 } }
+		localization_key = "e"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^7 = 67 } }
+		localization_key = "E"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^7 = 100 } }
+		localization_key = "r"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^7 = 68 } }
+		localization_key = "R"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^7 = 101 } }
+		localization_key = "t"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^7 = 69 } }
+		localization_key = "T"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^7 = 102 } }
+		localization_key = "y"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^7 = 70 } }
+		localization_key = "Y"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^7 = 103 } }
+		localization_key = "u"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^7 = 71 } }
+		localization_key = "U"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^7 = 104 } }
+		localization_key = "i"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^7 = 72 } }
+		localization_key = "I"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^7 = 105 } }
+		localization_key = "o"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^7 = 73 } }
+		localization_key = "O"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^7 = 106 } }
+		localization_key = "p"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^7 = 74 } }
+		localization_key = "P"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^7 = 107 } }
+		localization_key = "a"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^7 = 75 } }
+		localization_key = "A"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^7 = 108 } }
+		localization_key = "s"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^7 = 76 } }
+		localization_key = "S"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^7 = 109 } }
+		localization_key = "d"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^7 = 77 } }
+		localization_key = "D"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^7 = 110 } }
+		localization_key = "f"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^7 = 78 } }
+		localization_key = "F"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^7 = 111 } }
+		localization_key = "g"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^7 = 79 } }
+		localization_key = "G"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^7 = 112 } }
+		localization_key = "h"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^7 = 80 } }
+		localization_key = "H"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^7 = 113 } }
+		localization_key = "j"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^7 = 81 } }
+		localization_key = "J"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^7 = 114 } }
+		localization_key = "k"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^7 = 82 } }
+		localization_key = "K"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^7 = 115 } }
+		localization_key = "l"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^7 = 83 } }
+		localization_key = "L"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^7 = 116 } }
+		localization_key = "z"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^7 = 84 } }
+		localization_key = "Z"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^7 = 117 } }
+		localization_key = "x"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^7 = 85 } }
+		localization_key = "X"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^7 = 118 } }
+		localization_key = "c"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^7 = 86 } }
+		localization_key = "C"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^7 = 119 } }
+		localization_key = "v"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^7 = 87 } }
+		localization_key = "V"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^7 = 120 } }
+		localization_key = "b"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^7 = 88 } }
+		localization_key = "B"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^7 = 121 } }
+		localization_key = "n"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^7 = 89 } }
+		localization_key = "N"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^7 = 122 } }
+		localization_key = "m"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^7 = 90 } }
+		localization_key = "M"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^7 = 32 } }
+		localization_key = " "
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetHtChar8
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^8 = 97 } }
+		localization_key = "q"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^8 = 65 } }
+		localization_key = "Q"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^8 = 98 } }
+		localization_key = "w"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^8 = 66 } }
+		localization_key = "W"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^8 = 99 } }
+		localization_key = "e"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^8 = 67 } }
+		localization_key = "E"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^8 = 100 } }
+		localization_key = "r"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^8 = 68 } }
+		localization_key = "R"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^8 = 101 } }
+		localization_key = "t"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^8 = 69 } }
+		localization_key = "T"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^8 = 102 } }
+		localization_key = "y"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^8 = 70 } }
+		localization_key = "Y"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^8 = 103 } }
+		localization_key = "u"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^8 = 71 } }
+		localization_key = "U"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^8 = 104 } }
+		localization_key = "i"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^8 = 72 } }
+		localization_key = "I"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^8 = 105 } }
+		localization_key = "o"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^8 = 73 } }
+		localization_key = "O"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^8 = 106 } }
+		localization_key = "p"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^8 = 74 } }
+		localization_key = "P"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^8 = 107 } }
+		localization_key = "a"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^8 = 75 } }
+		localization_key = "A"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^8 = 108 } }
+		localization_key = "s"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^8 = 76 } }
+		localization_key = "S"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^8 = 109 } }
+		localization_key = "d"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^8 = 77 } }
+		localization_key = "D"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^8 = 110 } }
+		localization_key = "f"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^8 = 78 } }
+		localization_key = "F"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^8 = 111 } }
+		localization_key = "g"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^8 = 79 } }
+		localization_key = "G"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^8 = 112 } }
+		localization_key = "h"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^8 = 80 } }
+		localization_key = "H"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^8 = 113 } }
+		localization_key = "j"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^8 = 81 } }
+		localization_key = "J"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^8 = 114 } }
+		localization_key = "k"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^8 = 82 } }
+		localization_key = "K"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^8 = 115 } }
+		localization_key = "l"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^8 = 83 } }
+		localization_key = "L"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^8 = 116 } }
+		localization_key = "z"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^8 = 84 } }
+		localization_key = "Z"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^8 = 117 } }
+		localization_key = "x"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^8 = 85 } }
+		localization_key = "X"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^8 = 118 } }
+		localization_key = "c"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^8 = 86 } }
+		localization_key = "C"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^8 = 119 } }
+		localization_key = "v"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^8 = 87 } }
+		localization_key = "V"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^8 = 120 } }
+		localization_key = "b"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^8 = 88 } }
+		localization_key = "B"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^8 = 121 } }
+		localization_key = "n"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^8 = 89 } }
+		localization_key = "N"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^8 = 122 } }
+		localization_key = "m"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^8 = 90 } }
+		localization_key = "M"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^8 = 32 } }
+		localization_key = " "
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetHtChar9
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^9 = 97 } }
+		localization_key = "q"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^9 = 65 } }
+		localization_key = "Q"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^9 = 98 } }
+		localization_key = "w"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^9 = 66 } }
+		localization_key = "W"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^9 = 99 } }
+		localization_key = "e"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^9 = 67 } }
+		localization_key = "E"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^9 = 100 } }
+		localization_key = "r"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^9 = 68 } }
+		localization_key = "R"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^9 = 101 } }
+		localization_key = "t"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^9 = 69 } }
+		localization_key = "T"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^9 = 102 } }
+		localization_key = "y"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^9 = 70 } }
+		localization_key = "Y"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^9 = 103 } }
+		localization_key = "u"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^9 = 71 } }
+		localization_key = "U"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^9 = 104 } }
+		localization_key = "i"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^9 = 72 } }
+		localization_key = "I"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^9 = 105 } }
+		localization_key = "o"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^9 = 73 } }
+		localization_key = "O"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^9 = 106 } }
+		localization_key = "p"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^9 = 74 } }
+		localization_key = "P"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^9 = 107 } }
+		localization_key = "a"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^9 = 75 } }
+		localization_key = "A"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^9 = 108 } }
+		localization_key = "s"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^9 = 76 } }
+		localization_key = "S"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^9 = 109 } }
+		localization_key = "d"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^9 = 77 } }
+		localization_key = "D"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^9 = 110 } }
+		localization_key = "f"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^9 = 78 } }
+		localization_key = "F"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^9 = 111 } }
+		localization_key = "g"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^9 = 79 } }
+		localization_key = "G"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^9 = 112 } }
+		localization_key = "h"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^9 = 80 } }
+		localization_key = "H"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^9 = 113 } }
+		localization_key = "j"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^9 = 81 } }
+		localization_key = "J"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^9 = 114 } }
+		localization_key = "k"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^9 = 82 } }
+		localization_key = "K"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^9 = 115 } }
+		localization_key = "l"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^9 = 83 } }
+		localization_key = "L"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^9 = 116 } }
+		localization_key = "z"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^9 = 84 } }
+		localization_key = "Z"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^9 = 117 } }
+		localization_key = "x"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^9 = 85 } }
+		localization_key = "X"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^9 = 118 } }
+		localization_key = "c"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^9 = 86 } }
+		localization_key = "C"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^9 = 119 } }
+		localization_key = "v"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^9 = 87 } }
+		localization_key = "V"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^9 = 120 } }
+		localization_key = "b"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^9 = 88 } }
+		localization_key = "B"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^9 = 121 } }
+		localization_key = "n"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^9 = 89 } }
+		localization_key = "N"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^9 = 122 } }
+		localization_key = "m"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^9 = 90 } }
+		localization_key = "M"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^9 = 32 } }
+		localization_key = " "
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetHtChar10
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^10 = 97 } }
+		localization_key = "q"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^10 = 65 } }
+		localization_key = "Q"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^10 = 98 } }
+		localization_key = "w"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^10 = 66 } }
+		localization_key = "W"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^10 = 99 } }
+		localization_key = "e"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^10 = 67 } }
+		localization_key = "E"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^10 = 100 } }
+		localization_key = "r"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^10 = 68 } }
+		localization_key = "R"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^10 = 101 } }
+		localization_key = "t"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^10 = 69 } }
+		localization_key = "T"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^10 = 102 } }
+		localization_key = "y"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^10 = 70 } }
+		localization_key = "Y"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^10 = 103 } }
+		localization_key = "u"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^10 = 71 } }
+		localization_key = "U"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^10 = 104 } }
+		localization_key = "i"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^10 = 72 } }
+		localization_key = "I"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^10 = 105 } }
+		localization_key = "o"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^10 = 73 } }
+		localization_key = "O"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^10 = 106 } }
+		localization_key = "p"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^10 = 74 } }
+		localization_key = "P"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^10 = 107 } }
+		localization_key = "a"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^10 = 75 } }
+		localization_key = "A"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^10 = 108 } }
+		localization_key = "s"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^10 = 76 } }
+		localization_key = "S"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^10 = 109 } }
+		localization_key = "d"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^10 = 77 } }
+		localization_key = "D"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^10 = 110 } }
+		localization_key = "f"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^10 = 78 } }
+		localization_key = "F"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^10 = 111 } }
+		localization_key = "g"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^10 = 79 } }
+		localization_key = "G"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^10 = 112 } }
+		localization_key = "h"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^10 = 80 } }
+		localization_key = "H"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^10 = 113 } }
+		localization_key = "j"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^10 = 81 } }
+		localization_key = "J"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^10 = 114 } }
+		localization_key = "k"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^10 = 82 } }
+		localization_key = "K"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^10 = 115 } }
+		localization_key = "l"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^10 = 83 } }
+		localization_key = "L"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^10 = 116 } }
+		localization_key = "z"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^10 = 84 } }
+		localization_key = "Z"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^10 = 117 } }
+		localization_key = "x"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^10 = 85 } }
+		localization_key = "X"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^10 = 118 } }
+		localization_key = "c"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^10 = 86 } }
+		localization_key = "C"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^10 = 119 } }
+		localization_key = "v"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^10 = 87 } }
+		localization_key = "V"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^10 = 120 } }
+		localization_key = "b"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^10 = 88 } }
+		localization_key = "B"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^10 = 121 } }
+		localization_key = "n"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^10 = 89 } }
+		localization_key = "N"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^10 = 122 } }
+		localization_key = "m"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^10 = 90 } }
+		localization_key = "M"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^10 = 32 } }
+		localization_key = " "
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetHtChar11
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^11 = 97 } }
+		localization_key = "q"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^11 = 65 } }
+		localization_key = "Q"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^11 = 98 } }
+		localization_key = "w"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^11 = 66 } }
+		localization_key = "W"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^11 = 99 } }
+		localization_key = "e"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^11 = 67 } }
+		localization_key = "E"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^11 = 100 } }
+		localization_key = "r"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^11 = 68 } }
+		localization_key = "R"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^11 = 101 } }
+		localization_key = "t"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^11 = 69 } }
+		localization_key = "T"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^11 = 102 } }
+		localization_key = "y"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^11 = 70 } }
+		localization_key = "Y"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^11 = 103 } }
+		localization_key = "u"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^11 = 71 } }
+		localization_key = "U"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^11 = 104 } }
+		localization_key = "i"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^11 = 72 } }
+		localization_key = "I"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^11 = 105 } }
+		localization_key = "o"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^11 = 73 } }
+		localization_key = "O"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^11 = 106 } }
+		localization_key = "p"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^11 = 74 } }
+		localization_key = "P"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^11 = 107 } }
+		localization_key = "a"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^11 = 75 } }
+		localization_key = "A"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^11 = 108 } }
+		localization_key = "s"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^11 = 76 } }
+		localization_key = "S"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^11 = 109 } }
+		localization_key = "d"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^11 = 77 } }
+		localization_key = "D"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^11 = 110 } }
+		localization_key = "f"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^11 = 78 } }
+		localization_key = "F"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^11 = 111 } }
+		localization_key = "g"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^11 = 79 } }
+		localization_key = "G"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^11 = 112 } }
+		localization_key = "h"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^11 = 80 } }
+		localization_key = "H"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^11 = 113 } }
+		localization_key = "j"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^11 = 81 } }
+		localization_key = "J"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^11 = 114 } }
+		localization_key = "k"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^11 = 82 } }
+		localization_key = "K"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^11 = 115 } }
+		localization_key = "l"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^11 = 83 } }
+		localization_key = "L"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^11 = 116 } }
+		localization_key = "z"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^11 = 84 } }
+		localization_key = "Z"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^11 = 117 } }
+		localization_key = "x"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^11 = 85 } }
+		localization_key = "X"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^11 = 118 } }
+		localization_key = "c"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^11 = 86 } }
+		localization_key = "C"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^11 = 119 } }
+		localization_key = "v"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^11 = 87 } }
+		localization_key = "V"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^11 = 120 } }
+		localization_key = "b"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^11 = 88 } }
+		localization_key = "B"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^11 = 121 } }
+		localization_key = "n"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^11 = 89 } }
+		localization_key = "N"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^11 = 122 } }
+		localization_key = "m"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^11 = 90 } }
+		localization_key = "M"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^11 = 32 } }
+		localization_key = " "
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetHtChar12
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^12 = 97 } }
+		localization_key = "q"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^12 = 65 } }
+		localization_key = "Q"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^12 = 98 } }
+		localization_key = "w"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^12 = 66 } }
+		localization_key = "W"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^12 = 99 } }
+		localization_key = "e"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^12 = 67 } }
+		localization_key = "E"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^12 = 100 } }
+		localization_key = "r"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^12 = 68 } }
+		localization_key = "R"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^12 = 101 } }
+		localization_key = "t"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^12 = 69 } }
+		localization_key = "T"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^12 = 102 } }
+		localization_key = "y"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^12 = 70 } }
+		localization_key = "Y"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^12 = 103 } }
+		localization_key = "u"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^12 = 71 } }
+		localization_key = "U"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^12 = 104 } }
+		localization_key = "i"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^12 = 72 } }
+		localization_key = "I"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^12 = 105 } }
+		localization_key = "o"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^12 = 73 } }
+		localization_key = "O"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^12 = 106 } }
+		localization_key = "p"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^12 = 74 } }
+		localization_key = "P"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^12 = 107 } }
+		localization_key = "a"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^12 = 75 } }
+		localization_key = "A"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^12 = 108 } }
+		localization_key = "s"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^12 = 76 } }
+		localization_key = "S"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^12 = 109 } }
+		localization_key = "d"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^12 = 77 } }
+		localization_key = "D"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^12 = 110 } }
+		localization_key = "f"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^12 = 78 } }
+		localization_key = "F"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^12 = 111 } }
+		localization_key = "g"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^12 = 79 } }
+		localization_key = "G"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^12 = 112 } }
+		localization_key = "h"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^12 = 80 } }
+		localization_key = "H"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^12 = 113 } }
+		localization_key = "j"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^12 = 81 } }
+		localization_key = "J"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^12 = 114 } }
+		localization_key = "k"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^12 = 82 } }
+		localization_key = "K"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^12 = 115 } }
+		localization_key = "l"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^12 = 83 } }
+		localization_key = "L"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^12 = 116 } }
+		localization_key = "z"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^12 = 84 } }
+		localization_key = "Z"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^12 = 117 } }
+		localization_key = "x"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^12 = 85 } }
+		localization_key = "X"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^12 = 118 } }
+		localization_key = "c"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^12 = 86 } }
+		localization_key = "C"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^12 = 119 } }
+		localization_key = "v"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^12 = 87 } }
+		localization_key = "V"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^12 = 120 } }
+		localization_key = "b"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^12 = 88 } }
+		localization_key = "B"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^12 = 121 } }
+		localization_key = "n"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^12 = 89 } }
+		localization_key = "N"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^12 = 122 } }
+		localization_key = "m"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^12 = 90 } }
+		localization_key = "M"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^12 = 32 } }
+		localization_key = " "
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetHtChar13
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^13 = 97 } }
+		localization_key = "q"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^13 = 65 } }
+		localization_key = "Q"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^13 = 98 } }
+		localization_key = "w"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^13 = 66 } }
+		localization_key = "W"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^13 = 99 } }
+		localization_key = "e"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^13 = 67 } }
+		localization_key = "E"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^13 = 100 } }
+		localization_key = "r"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^13 = 68 } }
+		localization_key = "R"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^13 = 101 } }
+		localization_key = "t"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^13 = 69 } }
+		localization_key = "T"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^13 = 102 } }
+		localization_key = "y"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^13 = 70 } }
+		localization_key = "Y"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^13 = 103 } }
+		localization_key = "u"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^13 = 71 } }
+		localization_key = "U"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^13 = 104 } }
+		localization_key = "i"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^13 = 72 } }
+		localization_key = "I"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^13 = 105 } }
+		localization_key = "o"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^13 = 73 } }
+		localization_key = "O"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^13 = 106 } }
+		localization_key = "p"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^13 = 74 } }
+		localization_key = "P"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^13 = 107 } }
+		localization_key = "a"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^13 = 75 } }
+		localization_key = "A"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^13 = 108 } }
+		localization_key = "s"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^13 = 76 } }
+		localization_key = "S"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^13 = 109 } }
+		localization_key = "d"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^13 = 77 } }
+		localization_key = "D"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^13 = 110 } }
+		localization_key = "f"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^13 = 78 } }
+		localization_key = "F"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^13 = 111 } }
+		localization_key = "g"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^13 = 79 } }
+		localization_key = "G"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^13 = 112 } }
+		localization_key = "h"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^13 = 80 } }
+		localization_key = "H"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^13 = 113 } }
+		localization_key = "j"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^13 = 81 } }
+		localization_key = "J"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^13 = 114 } }
+		localization_key = "k"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^13 = 82 } }
+		localization_key = "K"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^13 = 115 } }
+		localization_key = "l"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^13 = 83 } }
+		localization_key = "L"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^13 = 116 } }
+		localization_key = "z"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^13 = 84 } }
+		localization_key = "Z"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^13 = 117 } }
+		localization_key = "x"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^13 = 85 } }
+		localization_key = "X"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^13 = 118 } }
+		localization_key = "c"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^13 = 86 } }
+		localization_key = "C"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^13 = 119 } }
+		localization_key = "v"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^13 = 87 } }
+		localization_key = "V"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^13 = 120 } }
+		localization_key = "b"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^13 = 88 } }
+		localization_key = "B"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^13 = 121 } }
+		localization_key = "n"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^13 = 89 } }
+		localization_key = "N"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^13 = 122 } }
+		localization_key = "m"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^13 = 90 } }
+		localization_key = "M"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^13 = 32 } }
+		localization_key = " "
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetHtChar14
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^14 = 97 } }
+		localization_key = "q"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^14 = 65 } }
+		localization_key = "Q"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^14 = 98 } }
+		localization_key = "w"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^14 = 66 } }
+		localization_key = "W"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^14 = 99 } }
+		localization_key = "e"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^14 = 67 } }
+		localization_key = "E"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^14 = 100 } }
+		localization_key = "r"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^14 = 68 } }
+		localization_key = "R"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^14 = 101 } }
+		localization_key = "t"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^14 = 69 } }
+		localization_key = "T"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^14 = 102 } }
+		localization_key = "y"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^14 = 70 } }
+		localization_key = "Y"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^14 = 103 } }
+		localization_key = "u"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^14 = 71 } }
+		localization_key = "U"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^14 = 104 } }
+		localization_key = "i"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^14 = 72 } }
+		localization_key = "I"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^14 = 105 } }
+		localization_key = "o"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^14 = 73 } }
+		localization_key = "O"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^14 = 106 } }
+		localization_key = "p"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^14 = 74 } }
+		localization_key = "P"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^14 = 107 } }
+		localization_key = "a"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^14 = 75 } }
+		localization_key = "A"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^14 = 108 } }
+		localization_key = "s"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^14 = 76 } }
+		localization_key = "S"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^14 = 109 } }
+		localization_key = "d"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^14 = 77 } }
+		localization_key = "D"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^14 = 110 } }
+		localization_key = "f"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^14 = 78 } }
+		localization_key = "F"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^14 = 111 } }
+		localization_key = "g"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^14 = 79 } }
+		localization_key = "G"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^14 = 112 } }
+		localization_key = "h"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^14 = 80 } }
+		localization_key = "H"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^14 = 113 } }
+		localization_key = "j"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^14 = 81 } }
+		localization_key = "J"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^14 = 114 } }
+		localization_key = "k"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^14 = 82 } }
+		localization_key = "K"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^14 = 115 } }
+		localization_key = "l"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^14 = 83 } }
+		localization_key = "L"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^14 = 116 } }
+		localization_key = "z"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^14 = 84 } }
+		localization_key = "Z"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^14 = 117 } }
+		localization_key = "x"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^14 = 85 } }
+		localization_key = "X"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^14 = 118 } }
+		localization_key = "c"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^14 = 86 } }
+		localization_key = "C"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^14 = 119 } }
+		localization_key = "v"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^14 = 87 } }
+		localization_key = "V"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^14 = 120 } }
+		localization_key = "b"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^14 = 88 } }
+		localization_key = "B"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^14 = 121 } }
+		localization_key = "n"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^14 = 89 } }
+		localization_key = "N"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^14 = 122 } }
+		localization_key = "m"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^14 = 90 } }
+		localization_key = "M"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^14 = 32 } }
+		localization_key = " "
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetHtChar15
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^15 = 97 } }
+		localization_key = "q"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^15 = 65 } }
+		localization_key = "Q"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^15 = 98 } }
+		localization_key = "w"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^15 = 66 } }
+		localization_key = "W"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^15 = 99 } }
+		localization_key = "e"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^15 = 67 } }
+		localization_key = "E"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^15 = 100 } }
+		localization_key = "r"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^15 = 68 } }
+		localization_key = "R"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^15 = 101 } }
+		localization_key = "t"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^15 = 69 } }
+		localization_key = "T"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^15 = 102 } }
+		localization_key = "y"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^15 = 70 } }
+		localization_key = "Y"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^15 = 103 } }
+		localization_key = "u"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^15 = 71 } }
+		localization_key = "U"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^15 = 104 } }
+		localization_key = "i"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^15 = 72 } }
+		localization_key = "I"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^15 = 105 } }
+		localization_key = "o"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^15 = 73 } }
+		localization_key = "O"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^15 = 106 } }
+		localization_key = "p"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^15 = 74 } }
+		localization_key = "P"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^15 = 107 } }
+		localization_key = "a"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^15 = 75 } }
+		localization_key = "A"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^15 = 108 } }
+		localization_key = "s"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^15 = 76 } }
+		localization_key = "S"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^15 = 109 } }
+		localization_key = "d"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^15 = 77 } }
+		localization_key = "D"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^15 = 110 } }
+		localization_key = "f"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^15 = 78 } }
+		localization_key = "F"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^15 = 111 } }
+		localization_key = "g"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^15 = 79 } }
+		localization_key = "G"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^15 = 112 } }
+		localization_key = "h"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^15 = 80 } }
+		localization_key = "H"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^15 = 113 } }
+		localization_key = "j"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^15 = 81 } }
+		localization_key = "J"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^15 = 114 } }
+		localization_key = "k"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^15 = 82 } }
+		localization_key = "K"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^15 = 115 } }
+		localization_key = "l"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^15 = 83 } }
+		localization_key = "L"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^15 = 116 } }
+		localization_key = "z"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^15 = 84 } }
+		localization_key = "Z"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^15 = 117 } }
+		localization_key = "x"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^15 = 85 } }
+		localization_key = "X"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^15 = 118 } }
+		localization_key = "c"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^15 = 86 } }
+		localization_key = "C"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^15 = 119 } }
+		localization_key = "v"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^15 = 87 } }
+		localization_key = "V"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^15 = 120 } }
+		localization_key = "b"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^15 = 88 } }
+		localization_key = "B"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^15 = 121 } }
+		localization_key = "n"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^15 = 89 } }
+		localization_key = "N"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^15 = 122 } }
+		localization_key = "m"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^15 = 90 } }
+		localization_key = "M"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^15 = 32 } }
+		localization_key = " "
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetHtChar16
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^16 = 97 } }
+		localization_key = "q"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^16 = 65 } }
+		localization_key = "Q"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^16 = 98 } }
+		localization_key = "w"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^16 = 66 } }
+		localization_key = "W"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^16 = 99 } }
+		localization_key = "e"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^16 = 67 } }
+		localization_key = "E"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^16 = 100 } }
+		localization_key = "r"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^16 = 68 } }
+		localization_key = "R"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^16 = 101 } }
+		localization_key = "t"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^16 = 69 } }
+		localization_key = "T"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^16 = 102 } }
+		localization_key = "y"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^16 = 70 } }
+		localization_key = "Y"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^16 = 103 } }
+		localization_key = "u"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^16 = 71 } }
+		localization_key = "U"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^16 = 104 } }
+		localization_key = "i"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^16 = 72 } }
+		localization_key = "I"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^16 = 105 } }
+		localization_key = "o"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^16 = 73 } }
+		localization_key = "O"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^16 = 106 } }
+		localization_key = "p"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^16 = 74 } }
+		localization_key = "P"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^16 = 107 } }
+		localization_key = "a"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^16 = 75 } }
+		localization_key = "A"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^16 = 108 } }
+		localization_key = "s"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^16 = 76 } }
+		localization_key = "S"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^16 = 109 } }
+		localization_key = "d"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^16 = 77 } }
+		localization_key = "D"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^16 = 110 } }
+		localization_key = "f"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^16 = 78 } }
+		localization_key = "F"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^16 = 111 } }
+		localization_key = "g"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^16 = 79 } }
+		localization_key = "G"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^16 = 112 } }
+		localization_key = "h"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^16 = 80 } }
+		localization_key = "H"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^16 = 113 } }
+		localization_key = "j"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^16 = 81 } }
+		localization_key = "J"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^16 = 114 } }
+		localization_key = "k"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^16 = 82 } }
+		localization_key = "K"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^16 = 115 } }
+		localization_key = "l"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^16 = 83 } }
+		localization_key = "L"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^16 = 116 } }
+		localization_key = "z"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^16 = 84 } }
+		localization_key = "Z"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^16 = 117 } }
+		localization_key = "x"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^16 = 85 } }
+		localization_key = "X"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^16 = 118 } }
+		localization_key = "c"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^16 = 86 } }
+		localization_key = "C"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^16 = 119 } }
+		localization_key = "v"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^16 = 87 } }
+		localization_key = "V"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^16 = 120 } }
+		localization_key = "b"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^16 = 88 } }
+		localization_key = "B"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^16 = 121 } }
+		localization_key = "n"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^16 = 89 } }
+		localization_key = "N"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^16 = 122 } }
+		localization_key = "m"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^16 = 90 } }
+		localization_key = "M"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^16 = 32 } }
+		localization_key = " "
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetHtChar17
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^17 = 97 } }
+		localization_key = "q"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^17 = 65 } }
+		localization_key = "Q"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^17 = 98 } }
+		localization_key = "w"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^17 = 66 } }
+		localization_key = "W"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^17 = 99 } }
+		localization_key = "e"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^17 = 67 } }
+		localization_key = "E"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^17 = 100 } }
+		localization_key = "r"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^17 = 68 } }
+		localization_key = "R"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^17 = 101 } }
+		localization_key = "t"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^17 = 69 } }
+		localization_key = "T"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^17 = 102 } }
+		localization_key = "y"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^17 = 70 } }
+		localization_key = "Y"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^17 = 103 } }
+		localization_key = "u"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^17 = 71 } }
+		localization_key = "U"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^17 = 104 } }
+		localization_key = "i"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^17 = 72 } }
+		localization_key = "I"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^17 = 105 } }
+		localization_key = "o"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^17 = 73 } }
+		localization_key = "O"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^17 = 106 } }
+		localization_key = "p"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^17 = 74 } }
+		localization_key = "P"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^17 = 107 } }
+		localization_key = "a"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^17 = 75 } }
+		localization_key = "A"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^17 = 108 } }
+		localization_key = "s"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^17 = 76 } }
+		localization_key = "S"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^17 = 109 } }
+		localization_key = "d"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^17 = 77 } }
+		localization_key = "D"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^17 = 110 } }
+		localization_key = "f"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^17 = 78 } }
+		localization_key = "F"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^17 = 111 } }
+		localization_key = "g"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^17 = 79 } }
+		localization_key = "G"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^17 = 112 } }
+		localization_key = "h"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^17 = 80 } }
+		localization_key = "H"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^17 = 113 } }
+		localization_key = "j"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^17 = 81 } }
+		localization_key = "J"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^17 = 114 } }
+		localization_key = "k"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^17 = 82 } }
+		localization_key = "K"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^17 = 115 } }
+		localization_key = "l"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^17 = 83 } }
+		localization_key = "L"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^17 = 116 } }
+		localization_key = "z"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^17 = 84 } }
+		localization_key = "Z"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^17 = 117 } }
+		localization_key = "x"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^17 = 85 } }
+		localization_key = "X"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^17 = 118 } }
+		localization_key = "c"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^17 = 86 } }
+		localization_key = "C"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^17 = 119 } }
+		localization_key = "v"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^17 = 87 } }
+		localization_key = "V"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^17 = 120 } }
+		localization_key = "b"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^17 = 88 } }
+		localization_key = "B"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^17 = 121 } }
+		localization_key = "n"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^17 = 89 } }
+		localization_key = "N"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^17 = 122 } }
+		localization_key = "m"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^17 = 90 } }
+		localization_key = "M"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^17 = 32 } }
+		localization_key = " "
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetHtChar18
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^18 = 97 } }
+		localization_key = "q"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^18 = 65 } }
+		localization_key = "Q"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^18 = 98 } }
+		localization_key = "w"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^18 = 66 } }
+		localization_key = "W"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^18 = 99 } }
+		localization_key = "e"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^18 = 67 } }
+		localization_key = "E"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^18 = 100 } }
+		localization_key = "r"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^18 = 68 } }
+		localization_key = "R"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^18 = 101 } }
+		localization_key = "t"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^18 = 69 } }
+		localization_key = "T"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^18 = 102 } }
+		localization_key = "y"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^18 = 70 } }
+		localization_key = "Y"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^18 = 103 } }
+		localization_key = "u"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^18 = 71 } }
+		localization_key = "U"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^18 = 104 } }
+		localization_key = "i"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^18 = 72 } }
+		localization_key = "I"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^18 = 105 } }
+		localization_key = "o"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^18 = 73 } }
+		localization_key = "O"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^18 = 106 } }
+		localization_key = "p"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^18 = 74 } }
+		localization_key = "P"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^18 = 107 } }
+		localization_key = "a"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^18 = 75 } }
+		localization_key = "A"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^18 = 108 } }
+		localization_key = "s"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^18 = 76 } }
+		localization_key = "S"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^18 = 109 } }
+		localization_key = "d"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^18 = 77 } }
+		localization_key = "D"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^18 = 110 } }
+		localization_key = "f"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^18 = 78 } }
+		localization_key = "F"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^18 = 111 } }
+		localization_key = "g"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^18 = 79 } }
+		localization_key = "G"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^18 = 112 } }
+		localization_key = "h"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^18 = 80 } }
+		localization_key = "H"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^18 = 113 } }
+		localization_key = "j"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^18 = 81 } }
+		localization_key = "J"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^18 = 114 } }
+		localization_key = "k"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^18 = 82 } }
+		localization_key = "K"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^18 = 115 } }
+		localization_key = "l"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^18 = 83 } }
+		localization_key = "L"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^18 = 116 } }
+		localization_key = "z"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^18 = 84 } }
+		localization_key = "Z"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^18 = 117 } }
+		localization_key = "x"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^18 = 85 } }
+		localization_key = "X"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^18 = 118 } }
+		localization_key = "c"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^18 = 86 } }
+		localization_key = "C"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^18 = 119 } }
+		localization_key = "v"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^18 = 87 } }
+		localization_key = "V"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^18 = 120 } }
+		localization_key = "b"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^18 = 88 } }
+		localization_key = "B"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^18 = 121 } }
+		localization_key = "n"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^18 = 89 } }
+		localization_key = "N"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^18 = 122 } }
+		localization_key = "m"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^18 = 90 } }
+		localization_key = "M"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^18 = 32 } }
+		localization_key = " "
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetHtChar19
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^19 = 97 } }
+		localization_key = "q"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^19 = 65 } }
+		localization_key = "Q"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^19 = 98 } }
+		localization_key = "w"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^19 = 66 } }
+		localization_key = "W"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^19 = 99 } }
+		localization_key = "e"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^19 = 67 } }
+		localization_key = "E"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^19 = 100 } }
+		localization_key = "r"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^19 = 68 } }
+		localization_key = "R"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^19 = 101 } }
+		localization_key = "t"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^19 = 69 } }
+		localization_key = "T"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^19 = 102 } }
+		localization_key = "y"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^19 = 70 } }
+		localization_key = "Y"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^19 = 103 } }
+		localization_key = "u"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^19 = 71 } }
+		localization_key = "U"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^19 = 104 } }
+		localization_key = "i"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^19 = 72 } }
+		localization_key = "I"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^19 = 105 } }
+		localization_key = "o"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^19 = 73 } }
+		localization_key = "O"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^19 = 106 } }
+		localization_key = "p"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^19 = 74 } }
+		localization_key = "P"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^19 = 107 } }
+		localization_key = "a"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^19 = 75 } }
+		localization_key = "A"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^19 = 108 } }
+		localization_key = "s"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^19 = 76 } }
+		localization_key = "S"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^19 = 109 } }
+		localization_key = "d"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^19 = 77 } }
+		localization_key = "D"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^19 = 110 } }
+		localization_key = "f"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^19 = 78 } }
+		localization_key = "F"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^19 = 111 } }
+		localization_key = "g"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^19 = 79 } }
+		localization_key = "G"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^19 = 112 } }
+		localization_key = "h"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^19 = 80 } }
+		localization_key = "H"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^19 = 113 } }
+		localization_key = "j"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^19 = 81 } }
+		localization_key = "J"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^19 = 114 } }
+		localization_key = "k"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^19 = 82 } }
+		localization_key = "K"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^19 = 115 } }
+		localization_key = "l"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^19 = 83 } }
+		localization_key = "L"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^19 = 116 } }
+		localization_key = "z"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^19 = 84 } }
+		localization_key = "Z"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^19 = 117 } }
+		localization_key = "x"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^19 = 85 } }
+		localization_key = "X"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^19 = 118 } }
+		localization_key = "c"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^19 = 86 } }
+		localization_key = "C"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^19 = 119 } }
+		localization_key = "v"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^19 = 87 } }
+		localization_key = "V"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^19 = 120 } }
+		localization_key = "b"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^19 = 88 } }
+		localization_key = "B"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^19 = 121 } }
+		localization_key = "n"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^19 = 89 } }
+		localization_key = "N"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^19 = 122 } }
+		localization_key = "m"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^19 = 90 } }
+		localization_key = "M"
+	}
+	text = {
+		trigger = { check_variable = { ROOT.ht_typed_word^19 = 32 } }
+		localization_key = " "
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetTypedName
+	text = {
+		localization_key = "[GetHtChar0][GetHtChar1][GetHtChar2][GetHtChar3][GetHtChar4][GetHtChar5][GetHtChar6][GetHtChar7][GetHtChar8][GetHtChar9][GetHtChar10][GetHtChar11][GetHtChar12][GetHtChar13][GetHtChar14][GetHtChar15][GetHtChar16][GetHtChar17][GetHtChar18][GetHtChar19]"
+	}
+}

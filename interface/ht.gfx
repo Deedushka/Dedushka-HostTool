@@ -1,0 +1,16 @@
+spriteTypes = {
+
+	frameAnimatedSpriteType = {
+		name = "GFX_randy_dance_meme"
+		texturefile = "gfx/randy_dance_meme.dds"
+		noOfFrames = 35
+		animation_rate_fps = 35
+		play_on_show = yes
+		looping = yes
+	}
+
+	spriteType = {
+		name = "GFX_blank"
+		textureFile = "gfx/blank.dds"
+	}
+}
