@@ -1,0 +1,739 @@
+guiTypes = {
+	containerWindowType = {
+		name = ht_select_current
+		Orientation = UPPER_LEFT
+		position = { x = 300 y = 65 }
+		size = { width = 450 height = 250 }
+		moveable = no
+		clipping = no
+
+		containerWindowType = {
+			name = ht_select_current_overlay
+			position = { x = 15 y = 15 }
+
+			iconType = {
+				name = ht_select_current_overlay_flag
+				spriteType = GFX_flag_small2
+			}
+			iconType = {
+				name = ht_select_current_overlay_frame
+				spriteType = GFX_major_country_flag_overlay
+			}
+		}
+
+		instantTextBoxType = {
+			name = ht_select_current_text
+			position = { x = 70 y = 14 }
+			font = "hoi_16mbs"
+			format = left
+			text = ht_select_current_text_tt
+			maxWidth = 110
+			maxHeight = 50
+			fixedsize = yes
+		}
+
+		containerWindowType = {
+			name = ht_state_one_state
+			position = { x = 70 y = 65 }
+
+			buttonType = {
+				name = ht_state_one_state_capital
+				quadTextureSprite = GFX_decision_generic_monarchy
+				pdx_tooltip = ht_state_one_state_capital_tt
+			}
+			buttonType = {
+				name = ht_state_one_state_naming_btn
+				quadTextureSprite = GFX_decision_generic_nationalism
+				position = { x = 40 y = 0 }
+				pdx_tooltip = ht_state_one_state_naming_btn_tt
+			}
+		}
+
+		containerWindowType = {
+			name = ht_select_current_buff_overlay
+			position = { x = 15 y = 50 }
+
+			buttonType = {
+				name = ht_select_current_buff_overlay_flag
+				spriteType = GFX_flag_small2
+				position = { x = 0 y = 18 }
+				shortcut = "ctrl+e"
+				pdx_tooltip = ht_select_current_buff_overlay_flag_tt
+			}
+			iconType = {
+				name = ht_select_current_buff_overlay_frame
+				spriteType = GFX_div_designer_colonial_flag_frame
+				alwaystransparent = yes
+			}
+		}
+
+		containerWindowType = {
+			name = ht_select_current_states
+			position = { x = 10 y = 105 }
+
+			buttonType = {
+				name = ht_select_current_states_one
+				spriteType = GFX_sort_button_140x29
+				buttonText = "[HT_MARK_UNMARK_STATE_NAME]"
+				buttonFont = "hoi_16mbs"
+				shortcut = "ctrl+a"
+				pdx_tooltip = ht_select_current_states_tt
+			}
+			buttonType = {
+				name = ht_select_current_states_controlled
+				spriteType = GFX_sort_button_140x29
+				position = { x = 0 y = 30 }
+				buttonText = ht_select_current_states_controlled_tt
+				buttonFont = "hoi_16mbs"
+				shortcut = "ctrl+s"
+				pdx_tooltip = ht_select_current_states_tt
+			}
+			buttonType = {
+				name = ht_select_current_states_remove_all
+				spriteType = GFX_sort_button_140x29
+				position = { x = 0 y = 60 }
+				buttonText = ht_select_current_states_remove_all_tt
+				buttonFont = "hoi_16mbs"
+				shortcut = "ctrl+d"
+				pdx_tooltip = ht_select_current_states_tt
+			}
+			buttonType = {
+				name = ht_select_current_states_list_btn
+				quadTextureSprite = GFX_naval_automation_base
+				position = { x = 135 y = -2 }
+				pdx_tooltip = ht_select_current_states_list_btn_tt
+			}
+		}
+
+		gridBoxType = {
+			name = ht_select_current_core_dynamic_list
+			position = { x = 30 y = 200 }
+			size = { width = 0 height = 0 }
+			slotsize = { width = 51 height = 36 }
+			max_slots_horizontal = 8
+			max_slots_vertical = 2
+			add_horizontal = yes
+		}
+	}
+	containerWindowType = {
+		name = ht_state_list
+		position = { x = 480 y = 70 }
+		size = { width = 280 height = 190 }
+		verticalScrollbar = "right_vertical_slider"
+		margin = { top = 15 bottom = 15 left = 15 right = 20 }
+		fade_type = linear
+		fade_time = 250
+		background = {
+			name = bg
+			quadTextureSprite = GFX_tiled_bg_1_scrollbar
+		}
+
+		gridBoxType = {
+			name = ht_state_list_dynamic_list
+			position = { x = 0 y = 0 }
+			size = { width = 280 height = 190 }
+			slotsize = { width = 240 height = 28 }
+			max_slots_horizontal = 1
+			add_horizontal = no
+		}
+	}
+	
+	containerWindowType = {
+		name = ht_interact_with
+		position = { x = 300 y = 65 }
+		size = { width = 450 height = 250 }
+
+		containerWindowType = {
+			name = ht_select_interact
+			position = { x = 175 y = 15 }
+
+			buttonType = {
+				name = ht_select_interact_transfer
+				quadTextureSprite = GFX_decision_infiltrate_state
+				position = { x = 5 y = 0 }
+				pdx_tooltip = ht_select_interact_transfer_tt
+			}
+			buttonType = {
+				name = ht_select_interact_claim
+				quadTextureSprite = GFX_decision_hol_draw_up_staff_plans
+				position = { x = 40 y = 0 }
+				pdx_tooltip = ht_select_interact_claim_tt
+			}
+			buttonType = {
+				name = ht_select_interact_claim_del
+				quadTextureSprite = GFX_delete_template_button
+				scale = 0.7
+				position = { x = 60 y = 20 }
+				pdx_tooltip = ht_select_interact_claim_del_tt
+			}
+			buttonType = {
+				name = ht_select_interact_core
+				quadTextureSprite = GFX_decision_eng_trade_unions_support
+				position = { x = 80 y = 0 }
+				pdx_tooltip = ht_select_interact_core_tt
+			}
+			buttonType = {
+				name = ht_select_interact_core_del
+				quadTextureSprite = GFX_delete_template_button
+				scale = 0.7
+				position = { x = 100 y = 20 }
+				pdx_tooltip = ht_select_interact_core_del_tt
+			}
+			buttonType = {
+				name = ht_select_interact_compliance
+				quadTextureSprite = GFX_decision_generic_arrest
+				position = { x = 120 y = 0 }
+				pdx_tooltip = ht_select_interact_compliance_tt
+			}
+			buttonType = {
+				name = ht_select_interact_compliance_del
+				quadTextureSprite = GFX_delete_template_button
+				scale = 0.7
+				position = { x = 140 y = 20 }
+				pdx_tooltip = ht_select_interact_compliance_del_tt
+			}
+			buttonType = {
+				name = ht_select_interact_resistance
+				quadTextureSprite = GFX_decision_generic_assassination
+				position = { x = 160 y = 0 }
+				pdx_tooltip = ht_select_interact_resistance_tt
+			}
+			buttonType = {
+				name = ht_select_interact_resistance_del
+				quadTextureSprite = GFX_delete_template_button
+				scale = 0.7
+				position = { x = 180 y = 20 }
+				pdx_tooltip = ht_select_interact_resistance_del_tt
+			}
+			buttonType = {
+				name = ht_select_interact_resistance_add
+				quadTextureSprite = GFX_add_one
+				scale = 0.6
+				position = { x = 185 y = -2 }
+				pdx_tooltip = ht_select_interact_resistance_add_tt
+			}
+			buttonType = {
+				name = ht_select_interact_demilitarize
+				quadTextureSprite = GFX_decision_SWE_set_army_budget
+				position = { x = 200 y = 0 }
+				pdx_tooltip = ht_select_interact_demilitarize_tt
+			}
+			buttonType = {
+				name = ht_select_interact_demilitarize_del
+				quadTextureSprite = GFX_delete_template_button
+				scale = 0.7
+				position = { x = 220 y = 20 }
+				pdx_tooltip = ht_select_interact_demilitarize_del_tt
+			}
+			buttonType = {
+				name = ht_state_interact_manpower
+				quadTextureSprite = GFX_decision_generic_military
+				position = { x = 240 y = 0 }
+				pdx_tooltip = ht_state_interact_manpower_tt
+			}
+			buttonType = {
+				name = ht_state_interact_manpower_del
+				quadTextureSprite = GFX_delete_template_button
+				scale = 0.7
+				position = { x = 260 y = 20 }
+				pdx_tooltip = ht_state_interact_manpower_del_tt
+			}
+		}
+
+		containerWindowType = {
+			name = ht_state_interact
+			position = { x = 180 y = 35 }
+			size = { width = 220 height = 180 }
+
+			buttonType = {
+				name = ht_state_interact_oil
+				quadTextureSprite = GFX_decision_oil
+				position = { x = 0 y = 25 }
+				pdx_tooltip = ht_state_interact_oil_tt
+			}
+			buttonType = {
+				name = ht_state_interact_oil_del
+				quadTextureSprite = GFX_delete_template_button
+				scale = 0.6
+				position = { x = 20 y = 45 }
+				pdx_tooltip = ht_state_interact_oil_del_tt
+			}
+			buttonType = {
+				name = ht_state_interact_aluminium
+				quadTextureSprite = GFX_decision_aluminium
+				position = { x = 40 y = 25 }
+				pdx_tooltip = ht_state_interact_aluminium_tt
+			}
+			buttonType = {
+				name = ht_state_interact_aluminium_del
+				quadTextureSprite = GFX_delete_template_button
+				scale = 0.6
+				position = { x = 60 y = 45 }
+				pdx_tooltip = ht_state_interact_aluminium_del_tt
+			}
+			buttonType = {
+				name = ht_state_interact_rubber
+				quadTextureSprite = GFX_decision_rubber
+				position = { x = 80 y = 25 }
+				pdx_tooltip = ht_state_interact_rubber_tt
+			}
+			buttonType = {
+				name = ht_state_interact_rubber_del
+				quadTextureSprite = GFX_delete_template_button
+				scale = 0.6
+				position = { x = 100 y = 45 }
+				pdx_tooltip = ht_state_interact_rubber_del_tt
+			}
+			buttonType = {
+				name = ht_state_interact_tungsten
+				quadTextureSprite = GFX_decision_tungsten
+				position = { x = 120 y = 25 }
+				pdx_tooltip = ht_state_interact_tungsten_tt
+			}
+			buttonType = {
+				name = ht_state_interact_tungsten_del
+				quadTextureSprite = GFX_delete_template_button
+				scale = 0.6
+				position = { x = 140 y = 45 }
+				pdx_tooltip = ht_state_interact_tungsten_del_tt
+			}
+			buttonType = {
+				name = ht_state_interact_steel
+				quadTextureSprite = GFX_decision_steel
+				position = { x = 160 y = 25 }
+				pdx_tooltip = ht_state_interact_steel_tt
+			}
+			buttonType = {
+				name = ht_state_interact_steel_del
+				quadTextureSprite = GFX_delete_template_button
+				scale = 0.6
+				position = { x = 180 y = 45 }
+				pdx_tooltip = ht_state_interact_steel_del_tt
+			}
+			buttonType = {
+				name = ht_state_interact_chromium
+				quadTextureSprite = GFX_decision_chromium
+				position = { x = 200 y = 25 }
+				pdx_tooltip = ht_state_interact_chromium_tt
+			}
+			buttonType = {
+				name = ht_state_interact_chromium_del
+				quadTextureSprite = GFX_delete_template_button
+				scale = 0.6
+				position = { x = 220 y = 45 }
+				pdx_tooltip = ht_state_interact_chromium_del_tt
+			}
+			buttonType = {
+				name = ht_state_interact_coal
+				quadTextureSprite = GFX_decision_coal
+				position = { x = 240 y = 25 }
+				pdx_tooltip = ht_state_interact_coal_tt
+			}
+			buttonType = {
+				name = ht_state_interact_coal_del
+				quadTextureSprite = GFX_delete_template_button
+				scale = 0.6
+				position = { x = 260 y = 45 }
+				pdx_tooltip = ht_state_interact_coal_del_tt
+			}
+		}
+
+		containerWindowType = {
+			name = ht_select_state_category
+			position = { x = 210 y = 105 }
+
+			buttonType = {
+				name = ht_select_state_category_btn
+				quadTextureSprite = GFX_toggle_obsolete_button
+			}
+			instantTextBoxType = {
+				name = ht_select_state_category_text
+				position = { x = 23 y = 0 }
+				maxWidth = 150
+				font = "hoi_16mbs"
+				text = ht_select_state_category_text
+			}
+		}
+
+		containerWindowType = {
+			name = ht_state_build
+			position = { x = 210 y = 130 }
+
+			buttonType = {
+				name = ht_state_build_btn
+				quadTextureSprite = GFX_toggle_obsolete_button
+			}
+			instantTextBoxType = {
+				name = ht_state_build_text
+				position = { x = 23 y = 0 }
+				maxWidth = 150
+				font = "hoi_16mbs"
+				text = ht_state_build_text
+			}
+			buttonType = {
+				name = ht_state_build_slots
+				quadTextureSprite = GFX_decision_generic_factory
+				position = { x = 180 y = -20 }
+				pdx_tooltip = ht_state_build_slots_tt
+			}
+			buttonType = {
+				name = ht_state_build_slots_del
+				quadTextureSprite = GFX_delete_template_button
+				scale = 0.6
+				position = { x = 200 y = 0 }
+				pdx_tooltip = ht_state_build_slots_del_tt
+			}
+		}
+
+		containerWindowType = {
+			name = ht_resource_rights
+			position = { x = 210 y = 155 }
+
+			buttonType = {
+				name = ht_resource_rights_btn
+				quadTextureSprite = GFX_toggle_obsolete_button
+			}
+			instantTextBoxType = {
+				name = ht_resource_rights_text
+				position = { x = 23 y = 0 }
+				maxWidth = 150
+				font = "hoi_16mbs"
+				text = ht_resource_rights_text
+			}
+		}
+	}
+
+	containerWindowType = {
+		name = ht_state_category_extra
+		position = { x = 785 y = 55 }
+		size = { width = 220 height = 370 }
+		fade_type = linear
+		fade_time = 250
+
+		background = {
+			name = bg
+			quadTextureSprite = GFX_tiled_window2_1b_border
+		}
+
+		containerWindowType = {
+			name = ht_state_category_btns
+			position = { x = 20 y = 25 }
+			size = { width = 170 height = 370 }
+			clipping = yes
+			
+			buttonType = {
+				name = ht_category_wasteland_btn
+				quadTextureSprite = GFX_toggle_obsolete_button
+			}
+			instantTextBoxType = {
+				name = ht_category_wasteland_text
+				position = { x = 25 y = 1 }
+				font = "hoi_16mbs"
+				text = ht_category_wasteland_text
+			}
+
+			buttonType = {
+				name = ht_category_enclave_btn
+				quadTextureSprite = GFX_toggle_obsolete_button
+				position = { x = 0 y = 25 }
+			}
+			instantTextBoxType = {
+				name = ht_category_enclave_text
+				position = { x = 25 y = 26 }
+				font = "hoi_16mbs"
+				text = ht_category_enclave_text
+			}
+
+			buttonType = {
+				name = ht_category_tiny_island_btn
+				quadTextureSprite = GFX_toggle_obsolete_button
+				position = { x = 0 y = 50 }
+			}
+			instantTextBoxType = {
+				name = ht_category_tiny_island_text
+				position = { x = 25 y = 52 }
+				font = "hoi_16mbs"
+				text = ht_category_tiny_island_text
+			}
+			
+			buttonType = {
+				name = ht_category_pastoral_btn
+				quadTextureSprite = GFX_toggle_obsolete_button
+				position = { x = 0 y = 75 }
+			}
+			instantTextBoxType = {
+				name = ht_category_pastoral_text
+				position = { x = 25 y = 77 }
+				font = "hoi_16mbs"
+				text = ht_category_pastoral_text
+			}
+			
+			buttonType = {
+				name = ht_category_small_island_btn
+				quadTextureSprite = GFX_toggle_obsolete_button
+				position = { x = 0 y = 100 }
+			}
+			instantTextBoxType = {
+				name = ht_category_small_island_text
+				position = { x = 25 y = 102 }
+				font = "hoi_16mbs"
+				text = ht_category_small_island_text
+			}
+			
+			buttonType = {
+				name = ht_category_large_island_btn
+				quadTextureSprite = GFX_toggle_obsolete_button
+				position = { x = 0 y = 125 }
+			}
+			instantTextBoxType = {
+				name = ht_category_large_island_text
+				position = { x = 25 y = 127 }
+				font = "hoi_16mbs"
+				text = ht_category_large_island_text
+			}
+			
+			buttonType = {
+				name = ht_category_rural_btn
+				quadTextureSprite = GFX_toggle_obsolete_button
+				position = { x = 0 y = 150 }
+			}
+			instantTextBoxType = {
+				name = ht_category_rural_text
+				position = { x = 25 y = 152 }
+				font = "hoi_16mbs"
+				text = ht_category_rural_text
+			}
+			
+			buttonType = {
+				name = ht_category_developed_rural_btn
+				quadTextureSprite = GFX_toggle_obsolete_button
+				position = { x = 0 y = 175 }
+			}
+			instantTextBoxType = {
+				name = ht_category_developed_rural_text
+				position = { x = 25 y = 177 }
+				font = "hoi_16mbs"
+				text = ht_category_developed_rural_text
+			}
+			
+			buttonType = {
+				name = ht_category_sparse_urban_btn
+				quadTextureSprite = GFX_toggle_obsolete_button
+				position = { x = 0 y = 200 }
+			}
+			instantTextBoxType = {
+				name = ht_category_sparse_urban_text
+				position = { x = 25 y = 202 }
+				font = "hoi_16mbs"
+				text = ht_category_sparse_urban_text
+			}
+			
+			buttonType = {
+				name = ht_category_urban_btn
+				quadTextureSprite = GFX_toggle_obsolete_button
+				position = { x = 0 y = 225 }
+			}
+			instantTextBoxType = {
+				name = ht_category_urban_text
+				position = { x = 25 y = 227 }
+				font = "hoi_16mbs"
+				text = ht_category_urban_text
+			}
+			
+			buttonType = {
+				name = ht_category_dense_urban_btn
+				quadTextureSprite = GFX_toggle_obsolete_button
+				position = { x = 0 y = 250 }
+			}
+			instantTextBoxType = {
+				name = ht_category_dense_urban_text
+				position = { x = 25 y = 252 }
+				font = "hoi_16mbs"
+				text = ht_category_dense_urban_text
+			}
+			
+			buttonType = {
+				name = ht_category_metropolis_btn
+				quadTextureSprite = GFX_toggle_obsolete_button
+				position = { x = 0 y = 275 }
+			}
+			instantTextBoxType = {
+				name = ht_category_metropolis_text
+				position = { x = 25 y = 277 }
+				font = "hoi_16mbs"
+				text = ht_category_metropolis_text
+			}
+			
+			buttonType = {
+				name = ht_category_megalopolis_btn
+				quadTextureSprite = GFX_toggle_obsolete_button
+				position = { x = 0 y = 300 }
+			}
+			instantTextBoxType = {
+				name = ht_category_megalopolis_text
+				position = { x = 25 y = 302 }
+				font = "hoi_16mbs"
+				text = ht_category_megalopolis_text
+			}
+		}
+		
+	}
+
+	containerWindowType = {
+		name = ht_build_extra
+		position = { x = 785 y = 55 }
+		size = { width = 220 height = 385 }
+		fade_type = linear
+		fade_time = 250
+
+		background = {
+			name = bg
+			quadTextureSprite = GFX_tiled_window2_1b_border
+		}
+		gridBoxType = {
+			name = ht_build_state_list
+			position = { x = -55 y = 20 }
+			size = { width = 220 height = 420 }
+			slotsize = { width = 55 height = 50 }
+			max_slots_horizontal = 3
+			add_horizontal = yes
+		}
+	}
+
+	containerWindowType = {
+		name = ht_resource_rights_extra
+		position = { x = 785 y = 55 }
+		size = { width = 220 height = 385 }
+		fade_type = linear
+		fade_time = 250
+
+		background = {
+			name = bg
+			quadTextureSprite = GFX_tiled_window2_1b_border
+		}
+		
+		gridBoxType = {
+			name = ht_resource_rights_extra_list
+			position = { x = 0 y = 0 }
+			size = { width = 220 height = 385 }
+			slotsize = { width = 55 height = 50 }
+			max_slots_vertical = 7
+			add_horizontal = no
+		}
+
+		buttonType = {
+			name = ht_resource_rights_extra_add_btn
+			position = { x = 120 y = 140 }
+			quadTextureSprite = GFX_NV_btn_select
+			buttonFont = "hoi_16mbs"
+			buttonText = ht_resource_rights_extra_add_btn
+			pdx_tooltip = ht_resource_rights_extra_add_btn_tt
+		}
+		buttonType = {
+			name = ht_resource_rights_extra_del_btn
+			position = { x = 120 y = 180 }
+			quadTextureSprite = GFX_NV_btn_select
+			buttonFont = "hoi_16mbs"
+			buttonText = ht_resource_rights_extra_del_btn
+			pdx_tooltip = ht_resource_rights_extra_del_btn_tt
+		}
+	}
+	
+	# Container for dynamic list building [ht_build_state_list]
+	containerWindowType = {
+		name = ht_build_state_list_container
+
+		buttonType = {
+			name = ht_build_state_btn
+			position = { x = 0 y = 0 }
+			quadTextureSprite = GFX_buildings_strip
+			pdx_tooltip = ht_build_state_btn_tt
+		}
+		instantTextBoxType = {
+			name = ht_build_state_text
+			position = { x = 35 y = 0 }
+			font = "hoi_16mbs"
+			format = left
+			text = "ht_build_state_text"
+		}
+		buttonType = {
+			name = ht_build_state_btn_del
+			quadTextureSprite = GFX_cancel_conversion_button
+			position = { x = 30 y = 30 }
+			pdx_tooltip = ht_build_state_btn_del_tt
+		}
+	}
+
+	# Container for dynamic list resource rights [ht_resource_rights_extra_list]
+	containerWindowType = {
+		name = ht_resource_rights_extra_list_container
+
+		buttonType = {
+			name = ht_resource_rights_btn
+			position = { x = -55 y = 25 }
+			quadTextureSprite = GFX_resources_strip
+			pdx_tooltip = ht_resource_rights_tt
+		}
+
+		buttonType = {
+			name = ht_resource_rights_flag_btn
+			position = { x = -10 y = 25 }
+			quadTextureSprite = GFX_flag_small2
+			pdx_tooltip = ht_resource_rights_flag_btn_tt
+		}
+		iconType = {
+			name = ht_resource_rights_flag_frame
+			position = { x = -15 y = 20 }
+			quadTextureSprite = GFX_small_flag_frame_thin2_gold
+			alwaystransparent = yes
+		}
+	}
+
+	# Container for dynamic list states [ht_state_list_dynamic_list]
+	containerWindowType = {
+		name = ht_state_list_container
+
+		buttonType = {
+			name = ht_state_list_container_remove
+			spriteType = GFX_NV_btn_delete
+			position = { x = -15 y = 0 }
+			scale = 0.7
+		}
+		buttonType = {
+			name = ht_state_list_container_btn
+			quadTextureSprite = GFX_tiled_window_transparent
+			position = { x = 15 y = -2 }
+    		size = { x = 200 y = 24 }
+			buttonText = "[?THIS.GetName]([?THIS.GetID])"
+			buttonFont = "hoi_16mbs"
+			pdx_tooltip = "ht_state_list_container_btn_tt"
+    		format = left
+		}
+	}
+
+	# Container for dynamic list flags [ht_select_current_core_dynamic_list]
+	containerWindowType = {
+		name = ht_select_current_core_entry_list
+		position = { x = 0 y = 0 }
+		size = { width = 0 height = 0 }
+
+		buttonType = {
+			name = ht_select_current_core_flag
+			spriteType = GFX_flag_small2
+			position = { x = 9 y = 9 }
+			pdx_tooltip = ht_select_current_core_flag_tt
+		}
+		iconType = {
+			name = ht_select_current_core_frame
+			spriteType = GFX_mini_country_selector
+			frame = 1
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = ht_select_current_core_shine_frame
+			spriteType = GFX_mini_country_selector
+			frame = 2
+			alwaystransparent = yes
+		}
+	}
+}
